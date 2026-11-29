@@ -2,10 +2,10 @@
 ! EasyList ve EasyPrivacy: https://easylist.to (GPL-3.0 ya da CC BY-SA 3.0, The EasyList authors)
 ! AdGuard Turkish filter: https://github.com/AdguardTeam/AdGuardFilters (GPL-3.0)
 ! Lisans metni: liste/HAGEZI-LISANS.txt (GPL-3.0)
-! Surumler: easylist=202611281246 easyprivacy=202611281253 adguard-turkce=2.0.70.27
-! DodoBrowser degisiklik tarihi (UTC): 2026-11-28T12:59:56Z
+! Surumler: easylist=202611291321 easyprivacy=202611291313 adguard-turkce=2.0.70.27
+! DodoBrowser degisiklik tarihi (UTC): 2026-11-29T13:25:12Z
 ! Degisiklikler: kaynaklar birlestirildi, desteklenmeyen kurallar ve liste/filtre-istisnalari.txt satirlari suzuldu.
-! Satir: 142602
+! Satir: 142991
 ###AC_ad
 ###AD_160
 ###AD_300
@@ -13861,7 +13861,6 @@
 ##div[id^="kayan_reklam"]
 ##div[id^="lazyad-"]
 ##div[id^="mrec-leaderboard-"]
-##div[id^="optidigital-adslot"]
 ##div[id^="rc-widget-"]
 ##div[id^="st"][style^="z-index: 999999999;"]
 ##div[id^="sticky_ad_"]
@@ -14178,6 +14177,7 @@ $xhr,3p,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|dood
 .gif$~3p,domain=giynikgazetesi.com|pandaspor.live
 .gif?Log=
 .gif?mpe=*&mpn=
+.gif?puid=
 .gif?stat=open
 .gif|$domain=/macboxtv\d+\.xyz$/
 .gif|$domain=24taraftarium12.xyz
@@ -19846,6 +19846,7 @@ $xhr,3p,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|dood
 @@||cdn.deviceinf.com^$domain=etail.market
 @@||cdn.engagement.coremedia.cloud^$domain=flytap.com
 @@||cdn.evgnet.com/beacon/homedepotofcainc/engage/scripts/evergage.min.js$script,domain=homedepot.ca
+@@||cdn.evgnet.com/beacon/pvrltd/pvr_prod/scripts/evergage.min.js$script,domain=inoxmovies.com
 @@||cdn.ex.co^$domain=mm-watch.com|theautopian.com
 @@||cdn.facil-iti.app/tags/faciliti-tag.min.js$script,domain=apec.fr|kyoto.travel
 @@||cdn.getblueshift.com/blueshift.js$script,domain=rentcafe.com
@@ -20534,6 +20535,7 @@ $xhr,3p,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|dood
 @@||mparticle.com/js/v2/*/mparticle.js$script,domain=bk.com|bravotv.com|cnbc.com|gymshark.com|motortrendondemand.com|nbcsports.com
 @@||mpsnare.iesnare.com^$script,domain=aswbe.ana.co.jp|citi.com|citibank.com|jbhifi.com.au|login.skype.com|oreillyauto.com|power.fi|princessauto.com|ringcentral.com|screwfix.com|secure.coventrybuildingsociety.co.uk|usbank.com|verkkokauppa.com|vitacost.com|westernunion.com
 @@||msecnd.net/scripts/jsll-$script,domain=forms.microsoft.com|office.com|sharepoint.com|teams.microsoft.com
+@@||mssl.fwmrm.net/libs/adm/*/AdManager.js$script,domain=ruutu.fi
 @@||mtouch.facebook.com/ads/api/preview/$domain=business.facebook.com
 @@||mui.com^$generichide
 @@||multitest.ua/static/bower_components/boomerang/boomerang.js$~third-party
@@ -21138,6 +21140,7 @@ $xhr,3p,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|dood
 @@||wiktionary.org^$generichide
 @@||wordpress.org/plugins/$domain=wordpress.org
 @@||wordpress.org/stats/plugin/$domain=wordpress.org
+@@||workingclassheroes.co.uk/gtg-tm/gtm.js$~third-party
 @@||worldgravity.com^$script,domain=hotstar.com
 @@||wpfc.ml/b.gif$image,domain=holybooks.com
 @@||wrestlinginc.com/wp-content/themes/unified/js/prebid.js$~third-party
@@ -26725,6 +26728,7 @@ gayck.com##.simple-adv-spot
 gayemagazine.com###Containera2sdv > div > div > div[id^="comp-"]
 gayexpress.co.nz##.backstretch
 gayforfans.com##.iframe-container
+gayforfans.com##.slot-band
 gayforfans.com##a[href^="https://landing.mennetwork.com/"]
 gayfuckporn.tv,goldgay.tv,justustrannies.com##.b-random-column
 gaymaletube.name,gogaytube.tv,hdpornvideo.tv,madgaysex.com,xgaytube.tv##.b-advertisement
@@ -26976,7 +26980,7 @@ gizmodo.com,kotaku.com##.lg\:min-h-\[300px\]
 gizmodo.com,kotaku.com##.od-wrapper
 gizmodo.com,kotaku.com##.widget_keleops-ad
 gizmodo.jp#@#.l-ad
-gizza.ai,mixonline.com,radioworld.com##.site-ad
+gizza.ai,mixonline.com,radioworld.com,thedaddy.li##.site-ad
 glennbeck.com###sPost_0_0_5_0_15_5_0_1_2_0
 glennbeck.com###sPost_Default_Layout_0_0_6_0_0_9_0_1_2_0
 global.espreso.tv##.ym-video--wrapper
@@ -31737,8 +31741,10 @@ porn300.com##[class^="abcnn_"]
 porn300.com,porndroids.com###overlay-video
 porn300.com,porndroids.com##.hidden-under-920
 porn4fans.com###spot_player_start
+porn4fans.com##.ID_live_cam_inner
 porn4fans.com##.spot-wrap
 porn4fans.com##.top-links-wrap
+porn4fans.com##.top-related-av
 porn87.com##.ads_desktop
 porn87.com##.pc_instant
 porn87.com##.three_ads
@@ -35379,6 +35385,8 @@ vipifsa.com##.hidden.w-\[300px\]
 vipifsa.com##.max-w-\[1450px\]
 vipifsa.com##.space-y-2
 vipifsa.com##body > div.fixed.inset-0
+vipotv.com###hide_vip:has(> .amazon-disclosure)
+vipotv.com###hide_vip:has(> a[href^="https://amzn.to/"])
 viptube.com##.promotion
 virahaber.com##.banner-animation
 virginradio.co.uk##div[class^="css-"]:has(> .ad-outline)
@@ -36963,6 +36971,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||1j2n061x3td.www.digi.no^
 ||1j771bhgi.de^
 ||1jpbh5iht.de^
+||1jtk7p5r7bc1iv4lm8ok1mqyyirfrj.rest^
 ||1jutu5nnx.com^$popup
 ||1k-cdn.com/resimler/billboard/$domain=1000kitap.com
 ||1k5vz1ejbcx.staging.probemas.com^
@@ -37356,6 +37365,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||2mg2ibr6b.de^
 ||2mke5l187.de^
 ||2mo3neop.de^
+||2mrqxlmwobx1et2nln3xig5.cfd^
 ||2nn7r6bh1.de^
 ||2o7.net^$third-party
 ||2om93s33n.de^
@@ -37429,6 +37439,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||3100056af7.com^
 ||31022fabaa.com^
 ||3115a9099e.com^
+||311zkjr1zk4n4oeph.rest^
 ||3120jpllh.de^
 ||314gqd3es.de^
 ||31528c02be.com^
@@ -37909,6 +37920,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||61medya.net/wp-content/uploads/*/kule*.gif
 ||61v17rij.xyz^
 ||6227bf19ed.com^
+||625f17x2om143k.cfd^
 ||628f84ca27.com^
 ||62a53367c9.com^
 ||62ad.com^
@@ -38052,6 +38064,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||720pizleplus.cc/rek/
 ||7246ae5b07.com^
 ||724969cf37.com^
+||72935d1104.com^
 ||72a490562a.com^
 ||72a5af4969.com^
 ||72h1i16uzmbkvpn2e5.cfd^
@@ -42922,6 +42935,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||acevupgymfcdc.website^
 ||acexedge.com^$third-party
 ||acgfyruuadkfr.online^
+||acgjrbujxaekj.website^
 ||acgugjkxtebno.site^
 ||achaquetips.cfd^
 ||achcdn.com^
@@ -43682,6 +43696,8 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||adfox.yandex.ru^
 ||adfpoint.com^
 ||adfpoint.com^$popup
+||adfractal.com^
+||adfractal.com^$popup
 ||adfrontiers.com^
 ||adfusion.com^
 ||adfyre.co^
@@ -44806,6 +44822,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||aerifyspiky.com^
 ||aerksrxqolhmf.website^
 ||aerlingus.com/ahktqsewxjhguuxe.js
+||aerobeefartsmiching.cfd^
 ||aerobessurrah.com^
 ||aeroinsta.com.tr/code/js/0.js
 ||aeromark.actonservice.com^
@@ -45081,6 +45098,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||aftyhytidvhkw.website^
 ||afubffmmbpepd.space^
 ||afutfjyhihsdy.space^
+||afvcmanmewu.in^
 ||afvcrykaqo.in^
 ||afvnzlgxo.com^
 ||afwfwhqmvjgmo.online^
@@ -45099,6 +45117,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||agatanoxally.cyou^
 ||agatarainpro.com^
 ||agatebrook.info^
+||agateisland.mobi^
 ||agates.ru/counters/
 ||agathisdented.com^
 ||agattlaidvkmm.website^
@@ -45180,6 +45199,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||aglanceciting.cyou^
 ||aglancedariole.cfd^
 ||aglaosheuchs.com^
+||aglaresvante.click^
 ||agle21xe2anfddirite.com^
 ||agletssneb.com^
 ||aglfelmefbclw.online^
@@ -45291,6 +45311,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ahscdn.com^$popup
 ||ahskummakjt.com^
 ||ahsmrabukawc.in^
+||ahsolqaw.in^
 ||ahsxot.meaningfulbeauty.com^
 ||ahsyxlyqjzkcz.website^
 ||ahtcwbfctgvnk.site^
@@ -45309,6 +45330,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ahzqgr.au-sonpo.co.jp^
 ||ahzrdogdenuok.site^
 ||ahzygy.thesteelshop.com^
+||ai-watch.live/__l5e/trackevents
 ||ai.idg.se^
 ||ai.mist.com^
 ||ai.net.anwalt.de^
@@ -45582,6 +45604,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||akjtlgqrfokkr.online^
 ||akkashocwvu.in^
 ||akkieh.yumeyakata.com^
+||akkkfyfcfilfk.site^
 ||aklamator.com^$third-party
 ||aklryaqjsmezv.site^
 ||aklvbooruyymz.website^
@@ -45792,10 +45815,12 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||alitems.site^$popup
 ||alive-airport.com^
 ||aliveachiever.com^
+||aliveclock.info^
 ||aliveharbor.info^
 ||aliveharbor.me^
 ||alivelinen.com^
 ||aliveprompt.com^
+||aliverock.pro^
 ||aliwjo.com^
 ||aliyun.com/actionlog/
 ||aliyuncs.com/r.png
@@ -45903,6 +45928,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||almstda.tv^$popup
 ||alngdwetstglj.site^
 ||alnkhrhndzofe.online^
+||alnuingarret.cyou^
 ||alocdn.com^$third-party
 ||aloftriottomato.com^
 ||alogiansear.com^
@@ -45918,6 +45944,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||alota.xyz^
 ||alowpirl.click^
 ||alp1.drimki.fr^
+||alpacaearth.org^
 ||alpenridge.top^$popup
 ||alpha-affiliates.com^$third-party
 ||alpha.go.levelbank.com^
@@ -45983,6 +46010,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||aluvhyxwjnqyo.site^
 ||alvearypilin.qpon^
 ||alvenda.com^$third-party
+||alveolicrossed.click^
 ||alvsymqiclvac.online^
 ||alvxxpjuudnqu.site^
 ||alwayscare.starmountlife.com^
@@ -46203,6 +46231,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||amongstmask.com^
 ||amoralstern.com^
 ||amoretvisor.com^
+||amorinienos.com^
 ||amorphouscomprise.com^
 ||amovedleese.cfd^
 ||amovsodwrogxp.online^
@@ -46259,6 +46288,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||amusingbase.com^
 ||amusingbell.com^
 ||amusinghump.com^
+||amuykaaukmxfd.online^
 ||amuyontraiked.com^
 ||amveojmbffpma.online^
 ||amvtwk.thebottleclub.com^
@@ -46268,6 +46298,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||amxrtb.com^
 ||amxrtb.com^$third-party
 ||amxxream.in^
+||amygbowtjjzah.online^
 ||amylumauster.rest^
 ||amzfepdudlyvb.site^
 ||amznu.com^
@@ -47158,6 +47189,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||annual-gamers-choice.com^$popup
 ||annualrallybran.com^
 ||annualunion.com^
+||annuentglumous.com^
 ||annulargulleys.com^
 ||annulmentequitycereals.com^
 ||annulmentequitycereals.com^$popup
@@ -47196,6 +47228,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ans.mlb.com^
 ||ans.worldbaseballclassic.com^
 ||ans.yesnetwork.com^
+||anselhazzan.cfd^
 ||ansuksar.com^
 ||answerbook.com^$third-party
 ||answers.sg/embed/
@@ -48470,6 +48503,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||appcloud.appyreward.com^
 ||appdynamics.com^$third-party
 ||appearedon.com^
+||appelsbrucia.rest^
 ||appendad.com^
 ||appertlemogra.cyou^
 ||appetitecamisolereawake.com^
@@ -48710,6 +48744,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||aqle3.com^
 ||aqlphayjxwevf.site^
 ||aqlwabon.in^
+||aqmcrqabfegby.space^
 ||aqml.org^
 ||aqmzbk.avectoi.kr^
 ||aqnhivja.in^
@@ -48803,6 +48838,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||arclk.net/trax?
 ||arcmocbztwfsu.space^
 ||arcpublishing.com/beacon
+||arcsskieppe.com^
 ||arcteryx.com/943r4Fb8/init.js
 ||arcticattention.com^
 ||arcticsdargue.rest^
@@ -49185,6 +49221,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||asp.sexmy.site^
 ||aspa8.ozmall.co.jp^
 ||aspencore.com/syndication/v3/partnered-content/
+||aspenzenith.com^
 ||asperencium.com^
 ||aspersespoach.qpon^
 ||asphaltlub.com^
@@ -49561,6 +49598,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||atv.com.tr/WebTV/AdvertMiniPopupLive
 ||atv.com.tr/ads.txt
 ||atvvuchvbfkml.site^
+||atvzlrwhmedpm.website^
 ||atwhiqmah.in^
 ||atwola.com^
 ||atwpnsdqxrmfx.site^
@@ -49766,6 +49804,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||auusjuyhulimb.space^
 ||auvbgiwhyxbzp.website^
 ||auvcrhzgsjdem.online^
+||auvjlnmqowfxn.site^
 ||auvsqmezygxso.space^
 ||auwdff.dyfashion.ro^
 ||aux-log.bidmatic.io^
@@ -49903,6 +49942,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||awaaalxhkqivc.site^
 ||awakeexterior.com^
 ||awakengoaveserasion.cyou^
+||awaoksycnmboc.online^
 ||awap.equifax.com^
 ||awaps.yandex.net^
 ||awaps.yandex.ru^
@@ -49911,6 +49951,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||awarealley.com^
 ||awareaphony.qpon^
 ||awarecatching.com^
+||awareroad.info^
 ||awasete.com^$third-party
 ||awaybound.com^
 ||awbbcre.com^
@@ -50507,6 +50548,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||babres.xyz^
 ||babrootarrach.cfd^
 ||babsknacky.cfd^
+||babulssox.com^
 ||babyblog.ru/pixel?
 ||babyboomboomads.com^
 ||babyhonoursspoken.com^
@@ -51355,6 +51397,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||beltanekwarta.click^
 ||beltenefloit.com^
 ||belugascompte.cfd^
+||belygylykijife.com^
 ||belzwnejegbew.site^
 ||bemachopor.com^$popup
 ||bemail.it^*/analytics.js
@@ -52019,6 +52062,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||biolcheat.qpon^
 ||biolknsneejkc.online^
 ||biologylog.com^
+||biomanos.org^
 ||biomedcentral.com/track/
 ||biometuples.com^
 ||bionalmsful.cfd^
@@ -52027,6 +52071,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bionomysolera.com^
 ||biophysicsgroup.actonservice.com^
 ||biopsypainless.com^
+||bioqzwkxkwneq.site^
 ||biosolutions.tv/audience-proxy/
 ||bioswaypost.cyou^
 ||biotechnologysciences.com^
@@ -52061,6 +52106,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bisagrewiverns.cyou^
 ||bisbndqemwyll.online^
 ||biscuitbox.net^
+||biserezoned.click^
 ||bisetsoliped.com^
 ||bisikletforum.com/data/Siropu/images/
 ||bisikletforum.com/styles/sponsor/
@@ -52200,6 +52246,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bkfhvpacslvjh.site^
 ||bkflybitzrqic.site^
 ||bkgclwupffqez.site^
+||bkgnnugnvcuvz.online^
 ||bkgwadxzovl.com^
 ||bkgzynoggdslv.website^
 ||bkhhmyjvmfgxg.online^
@@ -52788,6 +52835,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bogmunchbeneath.com^
 ||bogrodius.com^
 ||bogustrouble.com^
+||bogwaypsend.com^
 ||bogwaytragulebedim.cyou^
 ||bohcgusfdrmyt.site^
 ||boheachive.rest^
@@ -53021,6 +53069,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bot.stackbots.com^
 ||bot.streaktrivia.com^
 ||botanysummarytables.com^
+||botargorut.cyou^
 ||botb.rtl2.de^
 ||botcheszest.com^
 ||botchssu.cyou^
@@ -53200,6 +53249,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bqszugpxadzlg.store^
 ||bqtboylklunvj.space^
 ||bqulkluzienpw.online^
+||bqumieamcdzuo.online^
 ||bquoheminqrp.com^
 ||bqvndd.ifood.com.br^
 ||bqwffrjiyel.com^
@@ -53475,6 +53525,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||breezybamboo.com^
 ||breezybright.com^
 ||breezygrove.com^
+||breezyrabbit.com^
 ||bregmaconablebinny.cyou^
 ||breirdunclimb.cyou^
 ||breitbart.com/t/assets/js/prebid
@@ -53490,6 +53541,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||brewthing.com^
 ||brfeneval.eccocar.com^
 ||brfree2move.eccocar.com^
+||brgnarbvnjwsa.online^
 ||brgnthxurfpzf.space^
 ||brgoazen.eccocar.com^
 ||brgroupeollandini.eccocar.com^
@@ -53524,6 +53576,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||brigadedelegatesandbox.com^$popup
 ||brigeching.com^
 ||briggie.org^
+||bright-depression.pro^
 ||brightadnetwork.com^$popup
 ||brightcloudridge.com^
 ||brightcoremind.com^
@@ -53716,6 +53769,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bruceleadx1.com^
 ||brucinslinkage.cfd^
 ||bruciteawreak.rest^
+||brufhofuqssqt.website^
 ||brugesgarner.com^
 ||brugocarz.eccocar.com^
 ||bruinsabby.com^
@@ -53937,6 +53991,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||buffetaccommodating.com^
 ||buffooncountabletreble.com^
 ||buffooncountabletreble.com^$popup
+||bufingarribes.com^$popup
 ||bugalaeddied.com^
 ||bugaruche.com^
 ||bugdsm.buffalo-boots.com^
@@ -54214,6 +54269,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||bveaafwiwktxb.space^
 ||bvewsgtwrbnaw.space^
 ||bvexmf.bigtv.ru^
+||bvfsnsergosec.space^
 ||bvhaxafqzblht.site^
 ||bvinzvoxggjpn.online^
 ||bvkuwv.muumuu-domain.com^
@@ -55022,6 +55078,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||careerwebsite.com/distrib_pages/jobs.cfm?
 ||carefoxcarrussqually.cfd^
 ||carefreefootball.pro^
+||carefulbasket.com^
 ||carefuldolls.com^
 ||carefultiger.com^
 ||carelessnurse.com^
@@ -55041,10 +55098,12 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||caribalpicea.com^
 ||caribanpitmans.com^
 ||caricatureboretangle.com^
+||caringalloy.com^
 ||caringcast.com^
 ||caringcoyote.com^
 ||caringdonut.com^
 ||caringfinch.com^
+||caringmango.pro^
 ||caringmink.com^
 ||caringshake.com^
 ||caringyarn.pro^
@@ -55211,6 +55270,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cattieravocate.cyou^
 ||cattlecommittee.com^
 ||caublarlpwmsn.site^
+||caubogeazumbreyakman.cfd^
 ||caudexintrine.com^
 ||cauldronfest.com^
 ||causecherry.com^
@@ -55246,6 +55306,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cbbbushtvomwo.site^
 ||cbc.ca/g/stats/
 ||cbc.pnc.com^
+||cbcjwzuppxdag.space^
 ||cbdatatracker.com^
 ||cbdedibles.site^
 ||cbdqehoncaict.site^
@@ -55323,8 +55384,10 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cciqma.cosabella.com^
 ||ccisuadjhxhjj.online^
 ||ccjzuavqrh.com^
+||cckwyashiro.cyou^
 ||cckxkdwesfaue.space^
 ||cclink.carfax.com^
+||cclqstceqvzja.space^
 ||ccmd.coveredca.com^
 ||ccmiocw.com^
 ||ccmoqobmauoqa.site^
@@ -55440,6 +55503,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cdn.flightconnections.com/js/before_pubfig.js
 ||cdn.fonts.net/t/1.css?
 ||cdn.ftwpcn.com^
+||cdn.gff.network^
 ||cdn.gov.cfigroup.com/webmon/s/source/webmon/$domain=weather.gov
 ||cdn.habernnc.com/banner/
 ||cdn.headlinesplus.com/tcm-widget.js
@@ -55705,6 +55769,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||census.misterspex.at^
 ||census.misterspex.no^
 ||censusmarrydespair.com^
+||centageswacken.com^
 ||centassels.com^
 ||centent.stemplay.cc^$popup
 ||center.io^$third-party
@@ -55730,6 +55795,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cephenbacurycarses.qpon^
 ||ceqspqzcifqhg.online^
 ||cequalabfzofp.online^
+||ceragoicing.cyou^
 ||ceramalmapachmayweed.cfd^
 ||ceramicturtleremnant.com^$document
 ||ceremonioustakeintoaccountcustomer.com^
@@ -55980,6 +56046,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||chasesseqqreburn.qpon^
 ||chasingcars.com.au/ads/
 ||chasmsrecite.cyou^
+||chassesrender.com^
 ||chat.deepseek.com/api/v0/telemetry
 ||chat.forddirectdealers.com^
 ||chat.groq.com/global_stats
@@ -56075,6 +56142,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||chefkoch.de/search/tracking/
 ||chefkoch.de/tracking/
 ||cheftoondiligord.site^
+||chegopape.rest^
 ||chekistirredcotman.cfd^
 ||chelsea.clicks.hqo.co^
 ||chemicalssmuglyuntying.com^
@@ -56140,6 +56208,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||childlikecrowd.com^
 ||childlikeexample.com^
 ||childlikeform.com^
+||childrendreami.com^$popup
 ||chilihandshakewing.com^
 ||chilimonoxidesalary.com^
 ||chilkatsievy.cyou^
@@ -56196,6 +56265,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||chordbelievingpossible.com^
 ||chordcoolies.com^
 ||chordstypikon.com^
+||choreainface.cyou^
 ||chorusdioecia.cyou^
 ||choseing.com^
 ||choseing.com^$popup
@@ -56399,6 +56469,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ciyxejfqrtvqq.site^
 ||ciyxsrdlcmnrg.site^
 ||cizegfgxpavpz.site^
+||cizndceagtzcd.space^
 ||cizzvi.beldona.com^
 ||cj2550.com^
 ||cj9wycx5gc5ztr.cfd^
@@ -56482,6 +56553,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ckrosvsppslck.site^
 ||cksfgh.jaycar.com.au^
 ||cksslmqxgddtw.space^
+||cktgefvxmimxj.website^
 ||ckubjahpwqzsc.online^
 ||ckumasvcknkzk.online^
 ||ckutiihmwx3qvk.cfd^
@@ -56939,6 +57011,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||clkcv.livede55.com^
 ||clkepd.com^
 ||clkfeed.com^$popup
+||clkhryrngtxjz.website^
 ||clkmg.com^$third-party
 ||clkmon.com^$popup
 ||clknrtrg.pro^
@@ -57180,6 +57253,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||clutchlilts.com^
 ||cluttercallousstopped.com^
 ||clutteredclaim.com^
+||clwxvbwqpflqg.website^
 ||clyblajtkoopx.site^
 ||clyemkrdwnuuk.online^
 ||clyerseulytin.com^
@@ -57389,6 +57463,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cnwetuaniiaal.site^
 ||cnwmynibckcyo.site^
 ||cnxddc.lodenfrey.com^
+||cnxquqrhrpoyn.online^
 ||cnxweb.com^$third-party
 ||cnzgraidqkkhw.site^
 ||cnzz.com/c.php?
@@ -57474,6 +57549,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||codextutus.com^
 ||codingskysail.com^
 ||codingunlocked.com^
+||codlingechuca.com^
 ||coefficy.com/ip/
 ||coelarwhosome.com^
 ||coeliabumpee.com^
@@ -57510,6 +57586,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cogocs.com^
 ||cogstate.actonservice.com^
 ||coguan.com^$third-party
+||cogwayskerb.com^
 ||cogxmr.travelplanet.pl^
 ||cogxnkfudgi.com^
 ||coherentchuckled.com^
@@ -57698,6 +57775,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||collyreliner.com^
 ||colmarsballism.cfd^
 ||colobinresever.com^
+||cololaquarry.click^
 ||colonistnobilityheroic.com^
 ||colonistnobilityheroic.com^$popup
 ||coloradoserves.com^
@@ -58671,6 +58749,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||correspondingsphereconceited.com^
 ||corrodedriveroverfed.com^
 ||corrupt-peak.com^
+||corrupt-raise.pro^
 ||corruptionburlylawsuit.com^
 ||corsetantsy.com^
 ||corsetcareful.click^
@@ -59026,6 +59105,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||cqksjgbfntbpk.site^
 ||cqlonl.spartoo.cz^
 ||cqloud.com/measurements/
+||cqlttggpfaowq.website^
 ||cqmaiamqsqeda.site^
 ||cqmodiigwrolu.site^
 ||cqnehbxviuboz.space^
@@ -59374,6 +59454,8 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||crta.metro.co.uk^
 ||crtracklink.com^
 ||crtsjbsjgvtrl.space^
+||crtsovicyst.com^
+||crttjyruaggmx.online^
 ||crtx.info^$third-party
 ||crtxikhiyhluu.site^
 ||crtznwsuivbvt.online^
@@ -59598,6 +59680,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ctmpjhldreytz.space^
 ||ctnsnet.com^
 ||ctnwuswpxgr.com^
+||ctoehwjubahya.website^
 ||ctogcnmaxzfao.online^
 ||ctosrd.com^
 ||ctosrd.com^$document
@@ -62820,6 +62903,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||dekkopinolin.com^
 ||dekolte.net/resim/dekolte336.gif
 ||dekuaaysxwfdw.space^
+||delateturtle.rest^
 ||delawstooded.com^
 ||delayeddisputecommotion.com^
 ||delayedjimjamseduct.cyou^
@@ -63191,6 +63275,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||dew9ckzjyt2gn.cloudfront.net^
 ||dewdroplagoon.com^
 ||dewermedidii.qpon^
+||dewierwurley.cyou^
 ||dewtrymayhems.qpon^
 ||dewwormna.cyou^
 ||dexchangegenius.com^
@@ -63290,6 +63375,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||dgmaxinteractive.com^$third-party
 ||dgmmntcknzljy.space^
 ||dgmolb.irishjobs.ie^
+||dgndpwwitbjog.space^
 ||dgoldsaidthewal.org^
 ||dgoynwlmoxgsx.space^
 ||dgrtccqbovu.com^
@@ -64140,6 +64226,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||djlqbgvlkqqpn.site^
 ||djm080u34wfc5.cloudfront.net^
 ||djmfvliilkkdl.site^
+||djmkvbxqfhzwq.online^
 ||djmzap.gamivo.com^
 ||djnaivalj34ub.cloudfront.net^
 ||djnezvbvenyrm.website^
@@ -64540,6 +64627,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||docomo.ne.jp/scripts/retargeting/retargeting.js
 ||docpicvggkfcp.site^
 ||docs.github.com/events
+||docsnsowpvltz.site^
 ||doct-umb.org^$popup
 ||doctrinekettleworsening.com^
 ||doctusflaxman.com^
@@ -64824,6 +64912,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||downloads.mcgladrey.com^
 ||downloadyt.com^
 ||downpayment.fernsby.com^
+||downqhtpzpwla.site^
 ||downrightfootball.com^
 ||downrightforever.pro^
 ||downstairsnegotiatebarren.com^
@@ -65021,6 +65110,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||drimquop.com^
 ||drinksbrash.com^
 ||drinkspitlikecrony.cyou^
+||drinvexis.com^$popup
 ||dripe.site^
 ||driv-analytics.com^$third-party
 ||drive.carpoollogistics.com^
@@ -66001,6 +66091,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||dzkobuufsvsmo.space^
 ||dzkygl.ullapopken.nl^
 ||dzlawmilngfcp.space^
+||dzlcvcxzpvdyz.website^
 ||dzlhwcoblc.com^
 ||dzloljaqszhbx.online^
 ||dzmrbjehnpkah.site^
@@ -66283,6 +66374,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||earbossysavvy.com^
 ||eardepth-prisists.com^
 ||eardropcurls.com^
+||earkfyfpgqppo.online^
 ||earlapssmalm.com^
 ||earleninaret.qpon^
 ||earlierties.com^
@@ -66680,6 +66772,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||edge-hls.doppiocdn.com/ping
 ||edge-hls.doppiocdn.live/ping
 ||edge-hls.doppiocdn.net/ping
+||edge-kit.io^
 ||edge-mobile-static.azureedge.net.iberostar.com^
 ||edge.adobedc.net/ee/v1/collect?
 ||edge.ads.twitch.tv^
@@ -66836,6 +66929,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||eeqkygeabndmo.online^
 ||eeqzqfexskuzh.site^
 ||eergortu.net^$popup
+||eeritqaihovhd.space^
 ||eesexz.butyraj.pl^
 ||eetspaae.net^
 ||eetspaae.net^$popup
@@ -67012,6 +67106,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ehiakjopnzwcc.online^
 ||ehiyxlnuujkps.store^
 ||ehmgtreajjlof.site^
+||ehncfgawzaafw.website^
 ||ehpjcjbqoplgmm.com^
 ||ehpmezpgselsb.space^
 ||ehqufypefcfkx.site^
@@ -67048,6 +67143,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||eightgreens.com^
 ||eighthlayer.net^
 ||eighthpowerfully.com^
+||eightslaired.click^
 ||eigzldopocmhs.online^
 ||eihcaairynifs.space^
 ||eiiknsfpyarmi.site^
@@ -67196,6 +67292,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||eland-tech.com^$third-party
 ||elanscopsing.cyou^
 ||elarekcrmtoed.online^
+||elastic-campaign.pro^
 ||elastic-sync.xyz^
 ||elasticad.net^
 ||elasticchange.com^
@@ -68644,6 +68741,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||erowall.com/126.js
 ||erowall.com/tf558550ef6e.js
 ||erp.qwic.nl^
+||erpugatajacql.website^
 ||erqndwzejjkkc.online^
 ||err.ifengcloud.ifeng.com^
 ||errandchavish.cfd^
@@ -68853,6 +68951,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||etjoeybjppksy.site^
 ||etjrkgaqrkfad.space^
 ||etk.locusrobotics.com^
+||etkavaqlukplo.com^
 ||etkybhmigxoyt.site^
 ||etl.springbot.com^
 ||etlergeyrhkmm.space^
@@ -69342,7 +69441,9 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ewfrnd.stockmann.ru^
 ||ewftroiauuftd.site^
 ||ewfyuviawtnqv.website^
+||ewgmavozrcktr.online^
 ||ewgnolruloumk.site^
+||ewgvcjjyxgogc.site^
 ||ewgvnexedf.com^
 ||ewhbhpsapnlhz.site^
 ||ewhonsmnejjpe.website^
@@ -69514,6 +69615,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||expatexchange.com/banner/
 ||expats.cz/images/amedia/
 ||expdirclk.com^$popup
+||expedererootbaalim.cyou^
 ||expedia.*/cl/
 ||expedia.*/tagging-client
 ||expedia.com/static/default/default/scripts/siteAnalytics.js
@@ -69728,6 +69830,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||eyvsrixrzszkl.online^
 ||eywfrgacrxglz.online^
 ||eywikbfstrckw.space^
+||eywiwuhxrfdnb.online^
 ||eywkdpzpyggcq.site^
 ||eywvko.shaddy.jp^
 ||eyxerhcpptb8f2.cfd^
@@ -69843,6 +69946,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||f928.pandasuite.io^
 ||f92j5.com^$third-party
 ||f9c42cfe0d.com^
+||f9op3qm6hjpej95.cfd^
 ||fa5.dn4.it^
 ||fa7e69f2d7.com^
 ||fa85cadfb0.com^
@@ -70096,6 +70200,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fascespro.com^
 ||fascespro.com^$document
 ||fascilideul.cfd^
+||fashercephas.com^
 ||fashion.edm.globalsources.com^
 ||fashion.tradeshow.globalsources.com^
 ||fashionista.com/.api/admiral
@@ -70217,9 +70322,11 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fbihxasvsvcln.site^
 ||fbjpji.europcar.es^
 ||fbmedia-ckl.com^$popup
+||fbmwheiqbhcat.online^
 ||fbnayfsagcchw.space^
 ||fbnazqugcohsu.space^
 ||fbnerumrpwobt.space^
+||fbnvcajhsrjvf.website^
 ||fbo-statistics-collector-tc.is.flippingbook.com^
 ||fboirhttd.com^
 ||fbojksrucqczm.space^
@@ -70365,6 +70472,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||febto.xyz^
 ||feckfulmisaver.com^
 ||fecksrexine.com^
+||fecykbgxnoelp.online^
 ||fedariestricksdosing.cyou^
 ||fedexfield.redskins.com^
 ||fedhjihhllyfy.online^
@@ -70406,6 +70514,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||feedyourheadmag.com^$popup
 ||feedytoyerbks.cyou^
 ||feelwarmth.com^
+||feevcurpsryrh.site^
 ||feezedmundalalces.cfd^
 ||fefinegoldforeyes.com^$popup
 ||fefupklsamwme.online^
@@ -70612,6 +70721,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fgxsmuyzcrshu.space^
 ||fgxuxjsfbhhnd.space^
 ||fgxxdehrmyrro.online^
+||fgyarrbhpgyad.space^
 ||fgyhvzvoxlyvs.space^
 ||fgzczmbjzeqfi.space^
 ||fh-dxy.com^
@@ -70998,6 +71108,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fixedlyfully.com^
 ||fixingcreepingstarter.com^
 ||fixionmedia.com^$third-party
+||fixiontousche.cfd^
 ||fixpsemfjmejn.online^
 ||fiyyutxomrsic.site^
 ||fizopp.duluthtrading.com^
@@ -71039,6 +71150,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fkbwtoopwg.com^
 ||fkdaik.lightinthebox.com^
 ||fkdeavpxkjuoa.space^
+||fkdovjagjrvhp.space^
 ||fkdwmpbpsggha.online^
 ||fketrypw.in^
 ||fkeupa.bett1.de^
@@ -72408,6 +72520,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fuckthat.xyz^
 ||fuckyoucash.com^$third-party
 ||fuclctdrjcvhs.online^
+||fuclqfqlpaptm.online^
 ||fucwufaprni.com^
 ||fudezz.bolasport.com^
 ||fudezz.grid.id^
@@ -72500,6 +72613,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fundsruffianfollows.com^
 ||funeraltimes.com/databaseimages/adv_
 ||funeraltimes.com/images/Banner-ad
+||fungatewhalers.com^
 ||fungiaobsign.cfd^
 ||fungicdiauloschemmy.qpon^
 ||fungidcolder.com^
@@ -72512,6 +72626,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||funnelbox.actonservice.com^
 ||funneld.com^$third-party
 ||funnelserv.systems^
+||funnelsteemcoerce.cfd^
 ||funnelytics.io^$third-party
 ||funniestpins.com/istripper-black-small.jpg$third-party
 ||funniestpins.com^
@@ -72620,6 +72735,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fvfabtecrmfua.website^
 ||fvgnrpuiatgtj.online^
 ||fvgywvnchmqgy.site^
+||fvhmdcxuowpcs.site^
 ||fvibcxczgkhmd.website^
 ||fvjjhpxpeaflj.space^
 ||fvkobfbmfdjhp.website^
@@ -72780,11 +72896,13 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||fzhlcpylcgicc.online^
 ||fzibfuaw.in^
 ||fzioggf.com^
+||fzjwjndmrsger.website^
 ||fzlnk.com^
 ||fzlpixsrxtixp.site^
 ||fzltkaptycrlv.website^
 ||fznonartdndab.site^
 ||fzoggyqmjxyhg.space^
+||fzokunbkvomrj.space^
 ||fzomznhnpgxee.website^
 ||fzoypgornqpef.online^
 ||fzqjvw.oakandluna.com^
@@ -72911,6 +73029,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gadssystems.com^$popup
 ||gaeldomyore.qpon^
 ||gafefhednctfh.site^
+||gaffersarieskillock.cfd^
 ||gaffprismed.com^
 ||gafiaxbgloyvs.space^
 ||gaflphlwqqhch.site^
@@ -72993,6 +73112,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||game8.jp/logs^
 ||gameads.io^
 ||gameanalytics.com^$third-party
+||gamebassadors.network^$popup
 ||gamecopyworld.com/*.php?
 ||gamecopyworld.com/aa/
 ||gamecopyworld.com/ddd/
@@ -73111,6 +73231,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gasehoauzxzzt.store^
 ||gaseityorchid.com^
 ||gaseousfunny.com^
+||gasipedibexide.com^
 ||gaslessgrapes.com^
 ||gaslikepipiri.rest^
 ||gasmanwharfed.com^
@@ -73210,6 +73331,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gbdsifghwetkz.site^
 ||gbede.com^
 ||gbewahozxl.com^
+||gbewkuqywmngv.website^
 ||gbgpaffsfayqz.site^
 ||gbguqrbokfdlz.space^
 ||gbgxunkbiouty.space^
@@ -73337,6 +73459,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gebaqi9c902.com^
 ||gebcgqxgcbote.website^
 ||gebir.xyz^
+||gebskcudtgsnr.online^
 ||gebxdxwenmkbr.online^
 ||gecfnc.foresight.jp^
 ||geckad.com^
@@ -73874,6 +73997,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ggifutcilvsbb.online^
 ||ggifvakvysycu.site^
 ||ggiscozcogsga.online^
+||ggktchaobfguc.online^
 ||gglvfczegumro.site^
 ||gglx.me^
 ||ggmseqjtwwslm.space^
@@ -73915,6 +74039,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ghepxcvmadltj.space^
 ||ghesscopsy.com^
 ||ghettoformed.com^
+||ghettotibiale.cfd^
 ||ghfwuozr.com^
 ||ghgsdzfzzunmb.online^
 ||ghhumhahablee.website^
@@ -74153,6 +74278,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gkfdkf.jdsports.co.uk^
 ||gkgrvoqpciyvj.online^
 ||gkgygj.verivox.de^
+||gkhowdigwwclj.site^
 ||gkhrjlvjscfqi.online^
 ||gkikhldehxcuh.space^
 ||gkiymzihcndek.website^
@@ -74168,6 +74294,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gkrtmc.com^
 ||gkrtmc.com^$document
 ||gkrtmc.com^$popup
+||gkrtvskehctpc.site^
 ||gksqdt.reitmans.com^
 ||gkszvanzrueuf.space^
 ||gkvfndkdzavrv.online^
@@ -74345,6 +74472,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gloriafacsim.cyou^
 ||gloriamfob.qpon^
 ||glorifynucleitripping.com^
+||gloriousacorn.com^
 ||gloriousbeef.com^
 ||gloriousberry.info^
 ||gloriousberry.pro^
@@ -74353,6 +74481,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||glossalstrums.cfd^
 ||glossarywhistled.com^
 ||glosserwhamble.com^
+||glossybargham.com^
 ||glossysilane.com^
 ||glostsganders.com^
 ||gloutanacard.com^
@@ -75171,6 +75300,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gog-statics.com/js/frontpagelogintracking-$script,domain=gog.com
 ||gog-statics.com/js/loginTracking-$script,domain=gog.com
 ||gogaej.momastore.jp^
+||gogoanime.is/anclytic-ajax
 ||gogoanime.me/zenny/
 ||gogofunding.actonservice.com^
 ||gogovapps.actonservice.com^
@@ -75963,6 +76093,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||guaninefulmine.qpon^
 ||guanoo.net^$third-party
 ||guapenamopeds.cyou^
+||guapenarestore.click^
 ||guarandcensurewiping.cyou^
 ||guarantee-cdn.com^$third-party
 ||guarapototes.com^
@@ -76141,6 +76272,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||gvrrsfpjvgask.space^
 ||gvsbtyngvsmoe.online^
 ||gvsevgkqvgixo.site^
+||gvspfgzpldioj.online^
 ||gvszsbtolzipu.site^
 ||gvt2.com^
 ||gvvoeqokbsewm.space^
@@ -76504,6 +76636,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||handy-tab.com^
 ||handyfireman.com^
 ||handyincrease.com^
+||handykayak.com^
 ||handymandeveloper.com^
 ||handymanthemepumpkin.com^
 ||handyonion.com^
@@ -76614,6 +76747,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hasbro.com/includes/js/metrics/
 ||hashabvervel.rest^
 ||hashcoin.co^$third-party
+||hashcounts.com^
 ||hashing.win^$third-party
 ||hashnest.com^$third-party
 ||hashtloftman.com^
@@ -76969,6 +77103,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||heedychickrehangs.cfd^
 ||heeloven.com^
 ||heezyocdqfdfk.site^
+||hefazacfaqrma.site^
 ||heftierticks.com^
 ||heg-cp.com/upm/$third-party
 ||hegapntlcebdy.online^
@@ -77058,6 +77193,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||helpmonks.com/cftag/
 ||helpnetsecurity.com/wp-admin/admin-ajax.php
 ||helpshift.com/events/
+||helpsmuermo.com^
 ||helvellreest.com^
 ||helvineslaked.rest^
 ||hem41xm47.com^
@@ -77066,6 +77202,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hemineedunks.com^
 ||heminenurse.com^
 ||hemnes.win^$third-party
+||hemodiasansi.cfd^
 ||hemvcieezucdp.website^
 ||hemylmepsmnq.com^
 ||hemyn.site^
@@ -77091,6 +77228,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hentaikey.com/images/banners/
 ||hentaini.com/img/ads/
 ||hentairider.com/banners/
+||hentaitracking.com^
 ||hentaiworld.tv/banners-script.js
 ||hentaiworldtv.b-cdn.net/wp-content/uploads/2023/11/ark1.avif
 ||hentent.stre4mplay.one^
@@ -77177,6 +77315,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||heyhuwldmzxok.online^
 ||heylink.com^$third-party
 ||heymatic.com^$third-party
+||heypensalps.com^
 ||heypreceding.com^
 ||heyptsfbxntii.site^
 ||heyserves.com^
@@ -77291,6 +77430,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hht8m6w8mnug.quine.sh^
 ||hhtizkpobmaoo.website^
 ||hhtteocvkxvph.online^
+||hhttnorbobjds.website^
 ||hhtzaekrnfyzc.site^
 ||hhtzqdpufbpnl.online^
 ||hhuaxquqbnpwd.online^
@@ -77480,6 +77620,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hirmatrix.hu^$third-party
 ||hirmbzroviasa.online^
 ||hirony.xyz^
+||hirplesasnortprise.cyou^
 ||hirsung.de^
 ||hirtv.hu/ajaxx/_stat/
 ||hirtv.hu/nx_general_stat.jpg?
@@ -77802,6 +77943,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hnvroitwwrvsf.website^
 ||hnwbhkraakeyp.site^
 ||hnwifmsebxemw.site^
+||hnwmuxeviifiz.space^
 ||hnwtejxpmyqlk.website^
 ||hnwttl.re-katsu.jp^
 ||hnxdbmuemwsty.online^
@@ -77880,6 +78022,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||holidayscissors.space^
 ||holidayslettucecircumvent.com^
 ||hollandwinly.cyou^
+||hollow-mortgage.pro^
 ||hollow-population.pro^
 ||hollowafterthought.com^
 ||hollowdoodleevent.com^
@@ -78190,6 +78333,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||hpilzison-r.online^
 ||hpiojmhtsxdvy.site^
 ||hpixajguwomwn.online^
+||hpixuuwaonifa.site^
 ||hpjdwjldynrfm.online^
 ||hpjofpfotjfyj.space^
 ||hpk42r7a.de^
@@ -78507,6 +78651,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||humblestress.com^
 ||humbleswagaun.cyou^
 ||humblieparians.rest^
+||humbuggaybine.cyou^
 ||humbuzzenows.cfd^
 ||humcrim.cfd^
 ||humdrumhobbies.com^
@@ -79274,6 +79419,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ifi-trk.informa.com^
 ||ifigent.com^
 ||ifigent.com^$popup
+||ifjwcirallqrx.website^
 ||ifkzro.llbean.co.jp^
 ||iflqxkawkuanc.online^
 ||ifmazzwntwnwg.site^
@@ -79502,6 +79648,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
 ||ikgqgwyopctjn.site^
 ||ikgvweawtkcqx.online^
+||ikhszikjbmigy.space^
 ||ikhvwypuezafp.site^
 ||ikiehmjbldppc.online^
 ||ikikigxywqcrf.site^
@@ -81478,6 +81625,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ingest.promptwatch.com^
 ||ingest.t3.codes^
 ||ingesteer.services-prod.nsvcs.net^
+||inglunecked.cyou^
 ||inglutpetum.com^
 ||ingraftballets.com^
 ||ingramvulgars.qpon^
@@ -81523,6 +81671,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||inklaotqejnmh.online^
 ||inklinkor.com^
 ||inkont.xyz^
+||inkrootcurring.click^
 ||inktad.com^
 ||inkubate.actonservice.com^
 ||inkvm.com^
@@ -82740,6 +82889,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ixltsrzszinaz.space^
 ||ixmmlinyririp.space^
 ||ixnp.com^
+||ixodianstridor.rest^
 ||ixorituyaubcu.site^
 ||ixrkpkhdiwtej.website^
 ||ixrrzaiiucxla.site^
@@ -83013,6 +83163,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jayqbgfkdypmw.website^
 ||jazuoujihigip.site^
 ||jazzdocumentary.com^
+||jazzespaean.cfd^
 ||jazzistagallop.com^
 ||jazzmenwintles.qpon^
 ||jazzpianofast.com^
@@ -83096,6 +83247,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jcveeydzthdrk.website^
 ||jcvfysvesqsyn.site^
 ||jcvjekupzunhw.website^
+||jcvlsdzgfzqbi.online^
 ||jcvtdoqmifyzt.site^
 ||jcvuysqcxgtta.site^
 ||jcvwteydzkhlr.space^
@@ -83420,6 +83572,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jiji.co.ke/tag_event
 ||jijrafocr.com^
 ||jijtajwhek.in^
+||jikpjpsrtlekt.site^
 ||jiktq0fr9hv6.meleton.ru^
 ||jilar.xyz^
 ||jiletin.xyz^
@@ -83583,6 +83736,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jlujxipdixrw.com^
 ||jlvaxxjzpqavi.online^
 ||jlvhwqtkmttgq.site^
+||jlvzsbfadvfsd.site^
 ||jly24aw29n5m-a.akamaihd.net^
 ||jlytgswydy.com^
 ||jlyxwjedjferf.online^
@@ -83632,6 +83786,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jnbhi.com^$document
 ||jnbtmnrktzdrt.space^
 ||jnejfjcwwacid.website^
+||jnevszkswuwat.site^
 ||jnhffeitzaycd.online^
 ||jnhykgiysawuq.site^
 ||jnjkkvkfwnlrd.site^
@@ -83913,6 +84068,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jqcebapfvycrv.site^
 ||jqchmauxbwkru.online^
 ||jqdhcjqfxmyjn.space^
+||jqdwqvjhzrssm.online^
 ||jqedrntdkxntn.space^
 ||jqfffomcfppgu.space^
 ||jqhdonugbkmfo.online^
@@ -84096,6 +84252,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jswgcctolbobd.space^
 ||jswiwtkhrghyr.online^
 ||jswlpe.modainpelle.com^
+||jswnbjpjaswhn.site^
 ||jswyrt.jp1880.de^
 ||jsxhottjzil.com^
 ||jsycwpazyzrfr.website^
@@ -84426,6 +84583,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jxryswulqobyu.space^
 ||jxsmzz.mytrauringstore.de^
 ||jxtzwthmfqppv.website^
+||jxuvavlvpdsxy.site^
 ||jxuwhxgwftoqv.site^
 ||jxvhcvhdeaadf.site^
 ||jxvrhx.fotokoch.de^
@@ -84437,6 +84595,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||jxyseijobkzzn.space^
 ||jxyygqaqqkjqiu.com^
 ||jyapmffzkbkbp.site^
+||jyavhwyolfwon.website^
 ||jybnuw.mudah.my^
 ||jyekwgudnajsai.com^
 ||jyfyrcnskjjhy.space^
@@ -84656,6 +84815,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kanoonjoug.com^
 ||kansascity.com/nyb-zsooli/
 ||kantartns.lt^$third-party
+||kantiannogg.com^
 ||kanwareyewink.rest^
 ||kanwarmillerheinies.qpon^
 ||kaolgxdjrgzqr.space^
@@ -84691,6 +84851,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||karxklgspgv.com^
 ||kasemato.net/wp-content/themes/kasemato/assets/access-analytics.js
 ||kasemato.net/wp-content/themes/kasemato/assets/frame-stats.js
+||kashgawarning.cfd^
 ||kasifbaikqhyq.online^
 ||kaspersky-labs.com/cld_track?
 ||kaspersky.com/assets/logSender.
@@ -84723,6 +84884,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kayak.*/vestigo/measure
 ||kayak.com/*/afterclick/
 ||kayanwashery.cyou^
+||kayjulfssghtx.site^
 ||kaynpjgtbwjuv.website^
 ||kayseriolay.com/upload/html-content/$image
 ||kazansanatv*.com/KazansanaTV_AD*.mp4
@@ -84852,6 +85014,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kdtbpt.brogsitter.de^
 ||kdtphnanqpvso.space^
 ||kduyukupdnikp.website^
+||kdwkvehofsbjo.site^
 ||kdwtwlinnb.com^
 ||kdytfirkumelw.space^
 ||kdzbtghmlyuoa.online^
@@ -84924,6 +85087,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||keoto.xyz^
 ||kep6.destinia.ie^
 ||kepqkimmiqcjp.space^
+||kepubckokzzgb.online^
 ||keqglr.panvel.com^
 ||ker2clk.com^
 ||ker2clk.com^$document
@@ -85164,6 +85328,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||killsremedy.com^
 ||kilojaya.com^
 ||kilometrix.de^$third-party
+||kiluckdombeya.click^
 ||kimbcmprbzjed.online^
 ||kimberlite.io^
 ||kimberlyspa.actonservice.com^
@@ -85272,6 +85437,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kivatweest.qpon^
 ||kivdtuobj.in^
 ||kivkmopakxkwo.online^
+||kivtuctzgxnrm.online^
 ||kiwanisburials.qpon^
 ||kiwanisosamin.com^
 ||kiwi.mdldb.net^
@@ -85299,6 +85465,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kjgfkogotgdfg.site^
 ||kjgmnojsekcps.website^
 ||kjhjvchwtppzv.space^
+||kjhymfqncmjwo.site^
 ||kjhyxdphquxwd.website^
 ||kjitkhmrqxhmz.online^
 ||kjjuuy.icaniwill.fi^
@@ -85713,6 +85880,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kprvlbto.com^
 ||kprwyomtkenby.space^
 ||kprzkcxmy.com^
+||kpslsmyvtikbm.online^
 ||kptlsmwckktvt.space^
 ||kptttannywfew.space^
 ||kpubcpxbliofy.com^
@@ -85816,6 +85984,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||krubutedessan.com^
 ||krudavmbgnwrc.website^
 ||krumanunsmote.com^
+||krushmedia.com^$third-party
 ||krwwcwlkiresb.site^
 ||krxd.net^
 ||kryvidmqdmlnm.space^
@@ -85872,6 +86041,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kthjuw.lyst.com.au^
 ||kthuynvnfbhtu.space^
 ||ktiebyesqavuz.online^
+||ktimgriqsqoln.site^
 ||ktimmewz.com^
 ||ktkjmp.com^
 ||ktla.com/CvbtpUrj/init.js
@@ -86027,6 +86197,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||kwbpge.jra-van.jp^
 ||kwbrtpsruanue.site^
 ||kwdddymzcebzh.site^
+||kwdefstvcoxrs.space^
 ||kwgavfflgjpop.site^
 ||kwgs.letudiant.fr^
 ||kwhpllmraltfm.website^
@@ -86345,6 +86516,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lacisaboma.com^
 ||lacnelmsvgghz.space^
 ||lacoccinelle.net/tools.js
+||laconictuth.cfd^
 ||lacqswjjbkljb.site^
 ||lacquercheeky.com^
 ||lacsguilds.com^
@@ -86610,6 +86782,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||launchjack.com^
 ||launchkite.com^
 ||launoiibcxdom.site^
+||launwillecarsten.cfd^
 ||laurel.macrovision.com^
 ||laurel.rovicorp.com^
 ||laurelcourtesyreservation.com^
@@ -86777,6 +86950,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ldiukrhlzqxus.space^
 ||ldjchxxckstvq.space^
 ||ldlc.com/V4px/js/ldlcmachine.js
+||ldlcddtqblhrx.website^
 ||ldldzsxhyrojs.space^
 ||ldlqnkdbozjjp.space^
 ||ldlyaohsraosg.online^
@@ -87009,6 +87183,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||legsuicidal.com^
 ||leguide.com/js/lgtrk-*.js
 ||lehmergambits.click^
+||lehrmanhylomyssofties.cfd^
 ||lehvokexdzgro.online^
 ||leiki.com^$third-party
 ||leipziger-stadtplan.com/t.gif
@@ -87144,6 +87319,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lewdl.com^
 ||lewdlyperseidangust.cyou^
 ||lewdspot.com/img/aff_
+||lewdstummel.rest^
 ||lewis.gct.com^
 ||lexicoggeegaw.website^
 ||lexity.com^$third-party
@@ -87285,6 +87461,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lhvptjkotfnkm.website^
 ||lhwzlbqjxcvaj.online^
 ||lhxqfxhqwoiiq.site^
+||lhytwyfqpnivg.online^
 ||lhzulh.tribeamrapali.com^
 ||li.blogtrottr.com^
 ||li.rtl2.de^
@@ -88447,6 +88624,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lipemiaaliptae.com^
 ||liplesssaligot.com^
 ||lipstickeducate.com^
+||lipurialibant.rest^
 ||liqddkrgoykak.site^
 ||liqnkbkszalmy.site^
 ||liquid-student.com^
@@ -88464,6 +88642,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lisedhvqseoqa.online^
 ||liseretopples.cyou^
 ||lisnkphenonfq.online^
+||lisperaiverssecpar.cfd^
 ||lisperscathjct.qpon^
 ||list-manage.com/track/
 ||list.fightforthefuture.org/mpss/o/*/o.gif
@@ -88622,6 +88801,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ljpjyaigzzecr.site^
 ||ljpnovfknjqyl.space^
 ||ljqpvo.hardrock.com^
+||ljslnvzgzgogx.space^
 ||ljueytdnmpfsn.online^
 ||ljuknwtnaqlgq.site^
 ||ljwaerigtjrxe.store^
@@ -88863,6 +89043,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||loadtime.org^
 ||loadtime.org^$document
 ||loadtpastell.org^
+||loadwave.io^
 ||loajawun.com^
 ||loamedstella.cfd^
 ||loanedcylices.cfd^
@@ -89724,6 +89905,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lungepinesapunchary.cyou^
 ||lunlllxfmkvxr.site^
 ||lunlyqvavjkfc.website^
+||lunqzh6czeyzr12v619l7.rest^
 ||lunygdgezgtnh.site^
 ||lunygidgea.qpon^
 ||lunyietruancyroxane.qpon^
@@ -89816,6 +89998,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lw.musictarget.com^
 ||lwadm.com^$third-party
 ||lwahyysblqbez.site^
+||lwcjnpzrmzzwn.site^
 ||lwdipkupxshsz.online^
 ||lwfnfwgbkgryv.site^
 ||lwgadm.com^
@@ -89893,6 +90076,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||lxswqh.oyorooms.com^
 ||lxtacluhwhcfy.site^
 ||lxtrack.com^$third-party
+||lxumneedyxtta.space^
 ||lxvuhkpbehdjt.website^
 ||lxwasy.tatragarden.ua^
 ||lxwmazdgleyxy.website^
@@ -90401,6 +90585,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||majorcleanup.net^
 ||majorgeeks.com/images/mg/ads/
 ||majormakeupsuffer.com^
+||makahsutten.rest^
 ||makbti.bandofboats.com^
 ||makciwhfyq.in^
 ||makdcdetqjvpl.online^
@@ -90442,6 +90627,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mallioras.openapp.link^
 ||mallorca.com/user/data/advertisements/
 ||mallumvolupte.com^
+||malmziodpkto.in^
 ||malthahooye.com^
 ||mamaethicinvent.com^
 ||mamminfinfish.com^
@@ -92503,6 +92689,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mcnxsrpgxzwem.online^
 ||mcobtobfooqc.in^
 ||mcontigo.com^$third-party
+||mcpoewqoubdvs.space^
 ||mcppsh.com^
 ||mcprofits.com^$third-party
 ||mcpuwpsh.com^
@@ -92702,6 +92889,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||meadow-static.xyz^
 ||meadowlullaby.com^
 ||mealdisparitydrip.com^
+||mealilykammeunewing.cfd^
 ||meaninglessaptly.com^
 ||meantimenourishclothes.com^
 ||meantimesubside.com^$popup
@@ -95011,6 +95199,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||millennialmedia.com^
 ||millerthe.com^
 ||milletplentifulcommentary.com^
+||milletscornifyflanker.cyou^
 ||millhouses.com^
 ||milligazete.com.tr/service/advertchannels^
 ||millihakimiyet.com/d/other/reklammm.jpg
@@ -95171,6 +95360,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||misspkl.com^$popup
 ||missvent.com^
 ||mistakeapartgolan.com^
+||mistendchukkas.cfd^
 ||mistertees.net^
 ||mistervillas.com^
 ||mistindue.click^
@@ -95292,6 +95482,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mkcf-defender.pro^
 ||mkcms.com/stats.js
 ||mkcmuoujzgsxv.online^
+||mkdsssrnbnqbj.website^
 ||mkefhmdydhnck.site^
 ||mkehaniyybtru.online^
 ||mkekzahca.com^
@@ -95309,6 +95500,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mkjsqrpmxqdf.com^$popup
 ||mkjuynhpyzwiv.space^
 ||mkkntzlexpryr.online^
+||mkkvewwatqfiz.online^
 ||mklik.gazeta.pl^
 ||mkltfc.atgp.jp^
 ||mklwfufdtjbwl.online^
@@ -96379,6 +96571,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mulchdenyhows.cyou^
 ||mulchimbiber.com^
 ||mulesto.com^
+||mulgaknees.com^
 ||mulgmzzbvwqcl.space^
 ||mulitauptoretitters.cyou^
 ||mulletscohere.com^
@@ -96534,6 +96727,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mvqahukerqyxq.space^
 ||mvrftrpxfxmac.online^
 ||mvrptblhcuehu.website^
+||mvsqbunstnmrw.online^
 ||mvssgdxowhhtt.site^
 ||mvstmjowjtxij.site^
 ||mvtracker.com^$third-party
@@ -96690,6 +96884,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||myafriend.com^
 ||myafriend.com^$document
 ||myafriend.com^$popup
+||myahwkxgcyhbi.website^
 ||myakiu.trendhim.ch^
 ||myalgicknelt.com^
 ||myangular.life^
@@ -96775,6 +96970,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||mymix.mixdevelopment.com^
 ||mymix.mixtel.com^
 ||mymix.mixtelematics.com^
+||mynahsbumpoff.cyou^
 ||mynahsterfez.shop^
 ||mynewcounter.com^$third-party
 ||mynsystems.com^$third-party
@@ -96993,6 +97189,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nailadversary.com^
 ||naillearn.com^
 ||nainagukpiwkm.site^
+||naincornumesses.cyou^
 ||nairapp.com^
 ||naiskoiwottingvitrine.cfd^
 ||naitheratresic.com^
@@ -97007,6 +97204,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nakanohito.jp^*/bi.js$important,domain=nexon.com
 ||nakdboeukjriq.space^
 ||nakdtuqfqomgj.website^
+||nakdwqlitwutc.website^
 ||naked.com/promos/
 ||nakedaccused.com^
 ||nakedanalytics.net^$third-party
@@ -97279,6 +97477,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ncnqvqyekbvno.site^
 ||ncom.dk^$third-party
 ||ncorzwalzpnbg.website^
+||ncpkptavyxpte.online^
 ||ncqbhbltopuqq.site^
 ||ncqwqvelogyba.space^
 ||ncregister.com/_swp_analytics?
@@ -97422,6 +97621,8 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nelonenmedia.fi/hitcounter$image
 ||nelonenmedia.fi/logger/
 ||nelp-defender.pro^
+||nelsonsbubby.com^
+||nelvoroq.com^
 ||nemansnlssphf.website^
 ||nemeaowmeffis.online^
 ||nemosa.co.za/images/mad_ad.png
@@ -97801,6 +98002,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nexxxt.biz^$third-party
 ||neztlwbosrksr.online^
 ||nezvjrpirpjis.site^
+||nf4t7vpl7uo6f4.rest^
 ||nf9gb6cfg4f5wy5vo.cfd^
 ||nfcliqjyhwatk.website^
 ||nfcube.com/assets/img/pixel.gif
@@ -97820,6 +98022,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nfmnrvmgujczf.website^
 ||nfmvsq.giuseppezanotti.com^
 ||nfnpyqupajfmo.website^
+||nfohuqcivpi.in^
 ||nfptar.giordanoshop.com^
 ||nfpxrhlnxtbpx.space^
 ||nfrdibffgpxoy.website^
@@ -98184,6 +98387,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nlbgmzxjrmwep.website^
 ||nlbukc.babyworld.se^
 ||nldkmgjovzzxk.online^
+||nldusdgdplxzv.space^
 ||nlerkltdcsznn.space^
 ||nlf6.vente-unique.pl^
 ||nlfthbrebiuoy.online^
@@ -98269,6 +98473,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nmvniwslrprun.space^
 ||nmxefyqfkjemw.site^
 ||nmxzdhybtiwga.online^
+||nmyhrbizuxzmo.website^
 ||nn125.com^
 ||nn125.com^$popup
 ||nnacfikowpsjw.online^
@@ -98324,8 +98529,10 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nobblespush.cyou^
 ||nobhxpgiyzrkb.site^
 ||nobleaccentshell.com^
+||nobleblouse.com^
 ||noblecables.com^
 ||noblefellow.com^
+||nobleflash.com^
 ||noblemangetawayeclipse.com^
 ||noblesnarrativepool.com^
 ||noblocktape.com/stat/
@@ -98346,6 +98553,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||noerrorwetlandsalomon.cyou^
 ||nofeu.com^
 ||noflake-aggregator-http.narvar.com^
+||nofoejkencgbs.online^
 ||nofraud.com/js/device.js
 ||nofraud.com^*/customer_code.js
 ||noftclykhdllg.space^
@@ -98371,6 +98579,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||noknqfkkltuft.online^
 ||nokymhnsljner.space^
 ||nol.yahoo.com^
+||noldephetae.rest^
 ||nolgueizkgcug.site^
 ||nolzmmmohdwfe.online^
 ||nom.familysearch.org^
@@ -98472,6 +98681,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nostrilswallpaper.com^
 ||noswgsfpprsyh.online^
 ||notableapple.com^
+||notateslinsang.com^
 ||notcardboard.com^
 ||note.com/api/v3/trackings/
 ||notebookballet.com^
@@ -98712,6 +98922,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nrl.com/siteassets/sponsorship/
 ||nrl.com^*/sponsors/
 ||nrlhvfqxwstsb.website^
+||nrlvxjctpgxjn.space^
 ||nrnanbwkwd.com^
 ||nrnma.com^
 ||nrofkaapzwu.in^
@@ -98782,6 +98993,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nshqbvdvvaxwx.store^
 ||nshvjayrvuykf.online^
 ||nsixrjjgqwio.com^
+||nsjwxixpifvaa.website^
 ||nslfxaqclyjdu.site^
 ||nslookup.io/pl.js
 ||nsm.dell.com^
@@ -98882,6 +99094,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ntvpforever.com^$popup
 ||ntvpinp.com^
 ||ntvpwpush.com^
+||ntvzisezaubmi.online^
 ||ntwjm27481xfj9ivutww.cfd^
 ||ntwkbc21.com^
 ||ntwkbc42.com^
@@ -99007,6 +99220,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nuyujp.barstoolsports.com^
 ||nuzjptiitdsjm.space^
 ||nuzrkozxu.com^
+||nuzybrqglvfaf.site^
 ||nv.inhaabit.com^
 ||nv3tosjqd.com^
 ||nv3tosjqd.com^$popup
@@ -99061,6 +99275,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||nwfkjx.gadventures.com^
 ||nwfuevalvjnar.space^
 ||nwgageutmzcwx.website^
+||nwhlxcllcoapn.site^
 ||nwiedbowafasz.online^
 ||nwjunrzhppxvd.space^
 ||nwlenexohjiomt.com^
@@ -99389,6 +99604,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||obqjcftbbenz.com^
 ||obqvss.debameubelen.be^
 ||obrazy.dlabiznesu.pracuj.pl^
+||obrchnpfwsbiz.website^
 ||obrqts.hudforeclosed.com^
 ||obrqupzkarrdx.site^
 ||obs.branderblender.com^
@@ -99608,6 +99824,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||odmhljecbnazq.site^
 ||odnaknopka.ru^
 ||odndagqudqzkm.com^
+||odnocdhhyt.in^
 ||odnoklassniki.ru/dk?cmd=videoStatNew
 ||odnwadzre.in^
 ||odologyelicit.com^
@@ -99755,6 +99972,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||officialvillage.pro^
 ||offidocs.com/media/system/*afi$script,~third-party
 ||offlapwolds.rest^
+||offletbouton.cyou^
 ||offloop.org/_vid/v1/collect
 ||offshoreassets.com^
 ||offshorecyclone.com^
@@ -100036,6 +100254,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||okdcrqtemifgo.online^
 ||okdigital.me^
 ||okepontiac.com^
+||okgwvamwlosem.site^
 ||okhwpomwoo.in^
 ||okhwxl.rnainc.jp^
 ||okhzwjshcpqjz.site^
@@ -100058,6 +100277,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||okoulvuvtzurb.site^
 ||okoumegastful.com^
 ||okqefbozkgqvd.website^
+||okqeqtfitsfpj.website^
 ||okrasbj6.de^
 ||okrqmavp.com^
 ||oksiqv.styletread.com.au^
@@ -100704,6 +100924,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||onwmmuxgvnpyw.online^
 ||onxfqnzyfbmio.online^
 ||onxgaladrj.in^
+||onxxmfrfpkbit.site^
 ||onxxvsjukorrb.online^
 ||onyvelamen.click^
 ||oo-syringe.com/prod/moat.js
@@ -100774,6 +100995,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||opclck.com^
 ||opctikzijfib.in^
 ||opdrkeqdvzgoi.website^
+||opdruqoh.in^
 ||opdvzscgsotag.site^
 ||opdwwovuhiapk.online^
 ||opecloud.com/ope-pdmp.js
@@ -100849,6 +101071,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||opera.com^*admaven$document
 ||opera.com^*admaven$popup
 ||operaserver.com^
+||operasfunned.rest^
 ||operateturfculprit.com^
 ||operationchicken.com^
 ||operationnail.com^
@@ -100867,6 +101090,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ophitesarician.qpon^
 ||ophoacit.com^$popup
 ||opi-nion.com^
+||opiarxlezipul.space^
 ||opiateoffendnasard.cyou^
 ||opifexlooks.cyou^
 ||opiismcattannounal.cfd^
@@ -101002,6 +101226,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||oqmzuxgipc.in^
 ||oqnbzrytqmwhs.site^
 ||oqncedhjskaak.website^
+||oqornfpbejosy.online^
 ||oqpelffjccmjf.space^
 ||oqphmccprsyie.site^
 ||oqqaagrfdsaxu.online^
@@ -101311,6 +101536,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||otherwisepassageinsulting.com^
 ||otherwiserustyvenomous.com^
 ||othhxcgwdtpl.com^
+||othinensile.cfd^
 ||othisf.tagomago.pl^
 ||othoxnahsrf.in^
 ||othqkyclkuxrr.space^
@@ -101542,6 +101768,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||outwzgpoxbplr.website^
 ||outyardjunco.com^
 ||ouvdxwuhsycyc.online^
+||ouverteseeings.com^
 ||ouvimymvxqhkp.site^
 ||ouviqwzxkkejz.website^
 ||ouvjnb.westernbikeworks.com^
@@ -101629,12 +101856,14 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||owalqwcmzucjs.space^
 ||owbbrrpwgehgr.site^
 ||owbhiwlzojmpx.website^
+||owcblfqixcufl.website^
 ||owdkghznkkocb.online^
 ||owdzizbeafxvw.site^
 ||owebsearch.com^$third-party
 ||owemcnw.com^
 ||owemementobenshi.cfd^
 ||owen.prolitteris.ch^
+||owenistgaiassa.rest^
 ||oweqehfrmrlfm.space^
 ||owfijkhomxdfo.space^
 ||owflibalnnfi.in^
@@ -101744,6 +101973,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||oxyopiacactoid.cfd^
 ||oxyopytidings.com^
 ||oxysijnvkoujm.space^
+||oxysomeramps.cyou^
 ||oxystc.com^
 ||oxzmasxuadysh.space^
 ||oyanascroggy.rest^
@@ -102767,6 +102997,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pdogbyrewtabk.site^
 ||pdp.gokwik.co/cart-get-tokens.html
 ||pdpbddvtsb.com^
+||pdpcghhoxhvns.site^
 ||pdprocessosage.cyou^
 ||pdptebicpdmry.online^
 ||pdqzrlfcyihsc.store^
@@ -102934,6 +103165,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||penniedtache.com^
 ||pennilessboost.com^
 ||pennilesscomingall.com^
+||pennonsneology.cyou^
 ||pennynetwork.com^$third-party
 ||pennyotcstock.com^
 ||penochidune.cyou^
@@ -103106,13 +103338,14 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||petaliaunfill.com^
 ||petametrics.com/*/activity
 ||petametrics.com/*/modal
-||petametrics.com^$third-party,domain=~meidasnews.com|~telegraph.co.uk|~thestreet.com
+||petametrics.com^$third-party,domain=~athlonsports.com|~meidasnews.com|~telegraph.co.uk|~thestreet.com
 ||petendereruk.com^
 ||petendereruk.com^$popup
 ||peterlyricaldodge.com^
 ||peterpangmerit.com^
 ||peterstousle.rest^
 ||petitechili.com^
+||petriegourds.cfd^
 ||petrierehaul.com^
 ||petrolgraphcredibility.com^
 ||petrolplaza.net/AdServer/
@@ -103213,6 +103446,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pgs.io^$third-party,domain=~publicgood.com
 ||pgshkzyqxqjjb.online^
 ||pgsivjmpdmjpu.online^
+||pgsjrrnudiige.online^
 ||pgsoloddwczpn.online^
 ||pgssl.com^
 ||pgt1.voyage-prive.es^
@@ -103293,6 +103527,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||phonyhardware.com^
 ||phoognol.com^$popup
 ||phosphatevotinglydia.com^
+||phosphocambogecroze.cfd^
 ||photicssuttees.cfd^
 ||photismdotherbiggah.cfd^
 ||photobox.com/event
@@ -103817,6 +104052,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pkeeper3.ru^$third-party
 ||pkexgxjqtnjim.online^
 ||pkfgxpgftniet.online^
+||pkfrlllofjhhx.site^
 ||pkfvfrnzcposg.online^
 ||pkg.balluff.com^
 ||pkhevp.suplinx.com^
@@ -104252,6 +104488,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||plsbl-staging.edison.se^
 ||plsbl.edison.se^
 ||plscllpvblcfq.site^
+||plsrp.com^
 ||plsrsvpgciwex.online^
 ||plt67r3b12lqc43r7jt77bl3y7qm443ri.cfd^
 ||pltamaxr.com^
@@ -104869,6 +105106,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pottylife.com^
 ||potwm.com^
 ||poucersignal.cyou^
+||pouchykappe.com^
 ||poudretsodomy.com^
 ||pouffescalaber.rest^
 ||pouhwpuqcutlc.online^
@@ -104988,6 +105226,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pqexpfqppdfqe.site^
 ||pqfukliknam.com^
 ||pqghqs.eastcl.com^
+||pqgowujqezaow.website^
 ||pqiicj.misterspex.se^
 ||pqitcohyrrnzv.online^
 ||pqixbnllqzmfp.space^
@@ -105356,6 +105595,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||prjlikkwstrkl.website^
 ||prksism.com^
 ||prkvlr.camper.com^
+||prldklidtmvsg.website^
 ||prlqvaxljviwu.site^
 ||prm.ua/en/events/
 ||prmtracking.com^$document
@@ -105785,6 +106025,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pryerssnuffed.cyou^
 ||pryingapollobemba.cfd^
 ||prymwelsedigd.online^
+||prytheeelong.click^
 ||prztkbkycbtgc.online^
 ||przucu.elkjop.no^
 ||ps.ex.co/cookie_sync
@@ -105854,6 +106095,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pswgpb.seshop.com^
 ||pswhvvfknpixy.site^
 ||psxlkwmzitocq.site^
+||psxxeilpxjaky.space^
 ||psxzadkhsaevp.space^
 ||psychcentral.com/api/drivers/
 ||psychedelicarithmetic.com^
@@ -106116,6 +106358,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pulverizedangle.com^
 ||pulyczmkwzfwg.space^
 ||pulyxlgvrlqco.space^
+||pulzoclipcrxz.space^
 ||pumanqahhb.in^
 ||pumaqmqix.com^
 ||pumavobis.cyou^
@@ -106342,6 +106585,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pv.partenaires-verisure.fr^
 ||pv.sohu.com^
 ||pv.xcar.com.cn^
+||pv8q423j2r97hnl2ntu6q2jlvc.cfd^
 ||pvasidywstera.website^
 ||pvclouds.com^$popup
 ||pvcnhlmuvgrcc.space^
@@ -106542,6 +106786,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||pzjoonojxxtuf.online^
 ||pzjzhawiuvkzuj.com^
 ||pzkaqvyqypgyd.site^
+||pzklpvmtqgraw.space^
 ||pzlsmpdqmlowi.site^
 ||pzmbetafgealw.online^
 ||pzoapdfmzfrqz.website^
@@ -106614,6 +106859,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qamdyvygzruekm.com^
 ||qamnyl.bever.nl^
 ||qamrajywditki.online^
+||qamrhjeeaacwp.online^
 ||qamurtajzovce.site^
 ||qanbzrgbcafeo.online^
 ||qansqnbflheqn.online^
@@ -106662,6 +106908,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qbse.intuit.com^
 ||qbssajzubnngf.space^
 ||qbstirlmttced.online^
+||qbthbfpdefymx.website^
 ||qbulqouctdzso.online^
 ||qbupzairypjtf.online^
 ||qbuqxddcgzenn.site^
@@ -106841,6 +107088,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qgkwnmyiwalgh.site^
 ||qgmikp.fleurdumal.com^
 ||qgnjagnvbajux.online^
+||qgnwclxhvvzaz.space^
 ||qgooqrubsgwgk.online^
 ||qgpsrnpchevrc.site^
 ||qgpyyoipci.com^
@@ -106994,6 +107242,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qkzrybopigalg.site^
 ||qkzuoyocjmsgu.site^
 ||qlabusjdmgoif.site^
+||qlbhirrcdfrjn.website^
 ||qlcbxdnymc.com^
 ||qlcmnszrrzdsp.website^
 ||qldmga.criteo.work^
@@ -107267,6 +107516,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qrltespsgkbsl.online^
 ||qrmccr.vernal.co.jp^
 ||qrmfmgsagyono.online^
+||qrmzxgkbtetaa.online^
 ||qrnjezhqzokqz.website^
 ||qrpqnjbslsmey.site^
 ||qrpwgt.drezzy.it^
@@ -107301,6 +107551,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qshwirfgvfkfg.website^
 ||qsicrqoimhnzn.online^
 ||qsifmdjtagkcn.site^
+||qsioelomfedtd.website^
 ||qsiwng.com^
 ||qsixcaxkudcdk.online^
 ||qsjokchmucv.com^
@@ -107491,6 +107742,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||quietleaffield.com^
 ||quietleafgarden.com^
 ||quietlythough.com^
+||quietnight.info^
 ||quietwindpath.com^
 ||quilatg.com^
 ||quillion.com^$third-party
@@ -107641,11 +107893,14 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qwpghcqlbstcd.space^
 ||qwpinzanwoakq.space^
 ||qwpusvbfqahfy.site^
+||qwrajdbqlhxhe.site^
+||qwrkyertcfbvl.website^
 ||qwskjvlutemqg.website^
 ||qwtag.com^
 ||qwtcmhgblnfeu.site^
 ||qwtrmnaewnctq.space^
 ||qwubjdcxzwwpw.site^
+||qwvcsbkbuglvz.website^
 ||qwvcwefqcijv.com^
 ||qwvhatqjlfbmp.online^
 ||qwwrqxlbplpws.website^
@@ -107706,6 +107961,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qyn6.ofertastelecable.es^
 ||qynyxhaopesox.site^
 ||qyogcr.amscope.com^
+||qyogfjwclykqm.online^
 ||qypgnzjkoawpe.online^
 ||qypqafuymygkj.online^
 ||qypuezrjzraew.site^
@@ -107734,6 +107990,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||qzdfeuspwetft.space^
 ||qzdqta.com^
 ||qzdsycgjsiakb.site^
+||qzexistkupifp.website^
 ||qzfxcf.coastal.com^
 ||qzhjpkgifhcfh.space^
 ||qzizvxzcdvxnd.website^
@@ -107977,6 +108234,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rake.11st.co.kr^
 ||rakeagerosel.com^
 ||rakefulseorita.cfd^
+||rakegrossopterins.cyou^
 ||rakiblinger.com^
 ||rakishgabling.com^
 ||rakkqlhtxwjnm.online^
@@ -108013,6 +108271,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ramuleupbrim.com^
 ||rancemalars.com^
 ||rancevoices.qpon^
+||ranchesinfixed.com^
 ||ranchospsw.com^
 ||ranchsatin.com^
 ||rancidframingyet.com^
@@ -108259,9 +108518,11 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rcglhxjdr.com^
 ||rcgltzpeupmpi.space^
 ||rcgwej.lights.co.uk^
+||rchmczxgbmltj.site^
 ||rcjqzugspmife.online^
 ||rcjrvsxcsgdpx.site^
 ||rcjzipeazsuly.website^
+||rclkddreghqqh.online^
 ||rcm.shinobi.jp^
 ||rcmnqgwsbdwzj.space^
 ||rcnhgfebinhck.space^
@@ -108493,6 +108754,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rebootsormers.com^
 ||rebootsuedebinomy.cfd^
 ||rebotepierre.com^
+||rebounddices.com^
 ||rebsoljuhmrdy.com^
 ||rebudpotboy.cyou^
 ||rebuffmealy.com^
@@ -108625,6 +108887,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||redbricksoap.com^
 ||redcapsfillip.com^$popup
 ||redclassic.actonservice.com^
+||redcnzgpoyvlm.online^
 ||redcounter.net^$third-party
 ||reddit.com/static/pixel.png$image
 ||reddit.com/timings/
@@ -109398,6 +109661,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||resteddiabetepocket.com^
 ||resterent.com^$popup
 ||restesvampey.com^
+||restfulretling.com^
 ||restfultools.com^
 ||restlesscompeldescend.com^
 ||restorationbowelsunflower.com^$popup
@@ -109662,6 +109926,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rgmseo.thejewellershop.com^
 ||rgmvmefmboorn.site^
 ||rgoydbrjeairi.site^
+||rgpztknkpssmp.space^
 ||rgqneyzmihvdg.space^
 ||rgsampwohebpr.space^
 ||rgshows.me/js/logger.js
@@ -109747,6 +110012,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rhybey.gap.co.jp^
 ||rhymezebra.com^
 ||rhynhmifegimi.site^
+||rhypticuvalha.click^
 ||rhythmclamour.com^
 ||rhythmeirene.com^
 ||rhythmrule.com^
@@ -109873,6 +110139,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||riqcmkwunofjl.site^
 ||riqunamcnaqaz.online^
 ||rirki.com^
+||rirrvdesdjafh.online^
 ||rirrydpcnfxvj.website^
 ||riscitsolutions.actonservice.com^
 ||risemiddleagedmart.com^
@@ -109881,10 +110148,12 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||risingestrange.com^
 ||risingshadewhite.com^
 ||riskaudioblinked.com^
+||riskaudioblinked.com^$popup
 ||riskedsueded.cfd^
 ||riskexcel.com^
 ||riskid.security^$third-party
 ||riskpoc.trip.com^
+||risqugirsh.com^
 ||rissolejugged.rest^
 ||ritfbtbqnmvxw.space^
 ||rittersjatki.com^
@@ -109945,6 +110214,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rkezuvqtxgltl.online^
 ||rkfttejbisaww.online^
 ||rkgwzfwjgk.com^
+||rkgyuieapubhp.site^
 ||rkgzpyhholgnl.online^
 ||rkhddfalgwcmr.online^
 ||rklmkbslgkdji.site^
@@ -110072,6 +110342,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||rnhonermxddxs.space^
 ||rnistrczswefs.online^
 ||rnitqbxrylggu.online^
+||rnjdvzznvwulp.space^
 ||rnjemaathjjge.space^
 ||rnlabs.com^$third-party
 ||rnmodtaeuegne.space^
@@ -111460,6 +111731,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sacchawaxbird.cyou^
 ||sace.aaa.com^
 ||sacelasartors.cfd^
+||sacfzbeepndsj.space^
 ||sachetfolkseydivort.cfd^
 ||sachetscrane.qpon^
 ||sackedphil.com^
@@ -112024,6 +112296,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sanpoiljejuna.cfd^
 ||sansyettusk.com^
 ||santiye.com.tr/*/emulzer-banner.jpg
+||sanyasisidle.com^
 ||sanynouncem.org^
 ||sanywnnlhmual.space^
 ||saoazftijjigm.online^
@@ -112039,6 +112312,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sapnest.com^
 ||sapo.*/clk?u=
 ||sapo.pt/Projects/sapoabd/
+||sapotatruth.com^
 ||sappedbebled.com^
 ||sapphirelilac.com^
 ||sappleshights.click^
@@ -112402,6 +112676,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sciouspavlovpundum.qpon^
 ||scispg.smu.edu.sg^
 ||scissorggrfiar.cfd^
+||scissorlolls.com^
 ||scissorsstatement.com^
 ||scixnmbaxkuls.space^
 ||scjlpq.navitime.co.jp^
@@ -112428,6 +112703,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||scnkzannzapes.site^
 ||scnt.rambler.ru^
 ||scode.randomhouse.com^
+||scoffssaggard.click^
 ||scoggerobtestslimily.qpon^
 ||scogruyyomglj.online^
 ||scoldeclipseillusion.com^
@@ -112582,6 +112858,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||scujknruxwcep.site^
 ||scukeknekbomd.website^
 ||sculksmaists.com^
+||scullediwis.rest^
 ||sculptorhomeworkpersecute.com^
 ||scupfulrespond.cyou^
 ||scupio.com^$third-party
@@ -112738,6 +113015,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||search.ch/audit/
 ||search4sports.com^
 ||searchapp.space^
+||searchapp.website^$popup
 ||searchcompletion.com/BannerHandler.ashx
 ||searchdatestoday.com^
 ||searchenginegenie.com^$third-party
@@ -113516,6 +113794,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||selfreliant-impact.com^
 ||selftour.walk.in^
 ||selfuntrillamorpha.cyou^
+||selinaabater.cyou^
 ||sellerapp.musely.com^
 ||sellerbittydraught.com^
 ||sellhealth.com^$third-party
@@ -113834,6 +114113,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||serxztgnpghfr.site^
 ||seskocaeli.com/assets/images/banner*.jpg
 ||seskutp.com^
+||seslpoydichul.space^
 ||session.bugsnag.kindle.amazon.dev^
 ||session.timecommerce.net^
 ||sessioncam.com^$third-party
@@ -114252,6 +114532,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sharpofferlinks.com^
 ||sharpofferlinks.com^$popup
 ||sharpspring.com^$third-party
+||sharpybirks.click^
 ||shasetsu.jp/metrics.js
 ||shatterloop.com^
 ||shauladubhe.com^$popup
@@ -114306,6 +114587,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||shfseppelta.cyou^
 ||shgakmobtupxs.website^
 ||shgcdn3.com^
+||shgoiugxasgbq.space^
 ||shhoix0fuonj0hz6.net.fidor.de^
 ||shiafelsic.com^
 ||shiekh.com/iJ55yhVs/init.js
@@ -114622,6 +114904,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||silimbompom.com^$third-party
 ||silklanguish.com^
 ||silkmenrattles.com^
+||silkychiefty.cfd^
 ||silkyslumber.com^
 ||sillerydecrown.com^
 ||sillinessclearly.com^
@@ -114639,6 +114922,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||silverwhitebirds.co^
 ||sim-technik.de/dvs.gif?
 ||sim-technik.de^*&uniqueTrackId=
+||simblinkootcha.com^
 ||simblumstaired.cyou^
 ||simconbutanefear.cfd^
 ||simerandom.qpon^
@@ -115227,6 +115511,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||slluhezaxbzwl.space^
 ||slmpjaeljsjkt.website^
 ||slngwtk.com^
+||slobsgraftredely.cyou^
 ||slodchessel.cyou^
 ||sloeri.com^
 ||slogantrend.de^$third-party
@@ -115244,6 +115529,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sloto.live^
 ||sloto.live^$document
 ||sloto.live^$popup
+||slotslotions.cyou^
 ||slourslicers.com^
 ||slow-bunch.com^
 ||slowdn.net^
@@ -118788,6 +119074,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sociaplus.com^$third-party
 ||sociomantic.com^
 ||socital.com^*/socital.js
+||sockedplussesglycide.cfd^
 ||socket.streamable.com^
 ||socketawayobject.com^
 ||socketbuild.com^
@@ -118883,6 +119170,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||solaranalytics.org^$popup
 ||solarcdn.me^$third-party
 ||solarcyclonesky.com^
+||solariaselves.cyou^
 ||solarislabyrinth.com^
 ||solarrecharge.net^
 ||solarscolder.cfd^
@@ -118900,6 +119188,8 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||solicitud.pacifico.com.pe^
 ||solidcams.com/api/metrics
 ||solidfiles.net^
+||solidhill.pro^
+||solidkettle.com^
 ||solidlyrotches.guru^
 ||solidscape.actonservice.com^
 ||solidsub.com^
@@ -119286,6 +119576,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sonperiyot.com/wp-content/uploads/*/300x250bannerssport.png
 ||sonperiyot.com/wp-content/uploads/*/728X90SSPORTBANNER.png
 ||sonsethel.com^
+||sonshipcrabier.click^
 ||sonsiecozing.rest^
 ||sonsstoop.com^
 ||sontfbmuqonzf.online^
@@ -119294,6 +119585,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sookypapoula.com^
 ||sooncoinsprecaution.com^
 ||soonpubplatform.online^
+||soorkybrock.rest^
 ||soorkylarixin.com^
 ||soothingglade.com^
 ||sootoarathus.net^
@@ -119424,6 +119716,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||sozinesscrawnyfaquirs.cfd^
 ||sozlsiexijubh.website^
 ||soznlghtktitc.website^
+||soztljfmpnhsp.website^
 ||sozzyvpsg.com^
 ||sp-app.fixly.pl^
 ||sp-trk.com^$third-party
@@ -119679,6 +119972,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||spiritdeserted.com^
 ||spiritlag.com^
 ||spiritscaution.com^
+||spiroidbolson.click^
 ||spirteddvaita.com^
 ||spisulabecrushwhewer.cyou^
 ||spitefulleapraspberry.com^
@@ -119692,6 +119986,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||spkqcrlngemrv.online^
 ||spktdsjraqfae.space^
 ||splash-screen.net^$third-party
+||splashandroll.com^
 ||splashfailed.com^
 ||spleennest.com^
 ||splendidaspen.com^
@@ -119732,6 +120027,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||spokepareilparify.cfd^
 ||spokesdonnie.rest^
 ||spokesmanalientwentieth.com^
+||spokesmazed.click^
 ||spolecznosci.net/files/
 ||spondylsejunct.qpon^
 ||spongecell.com^
@@ -122190,6 +122486,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||stereos2s.crutchfield.com^
 ||stereospoutfireextinguisher.com^
 ||stereotypedsugar.com^
+||stereumpsora.click^
 ||sterilecontradiction.com^
 ||sterlingwoods.com^$third-party
 ||steroidprop.com^
@@ -122826,11 +123123,13 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||suffariethenic.com^
 ||suffectbanjos.com^
 ||sufferwalkersilliness.com^
+||suffetestoursmirled.cyou^
 ||suffocatedeliberatelyslid.com^
 ||suffolkleifite.com^
 ||sufjiswidpcpa.site^
 ||sugabyte.actonservice.com^
 ||sugar.zhihu.com^
+||sugarchurch.com^
 ||suggesthometown.com^
 ||suggestionbridge.com^
 ||suggestionemphasiscourage.com^
@@ -123005,6 +123304,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||supplyframe.com^$third-party
 ||supplyprimacy.rest^
 ||supplyreward.com^
+||suppneabeknots.cyou^
 ||support.flex.com^
 ||support.github.com/_event
 ||support.github.com/_stats
@@ -123434,6 +123734,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||swqleb.adidas.ru^
 ||swqsmxpjmtupv.space^
 ||swrksnogbbojn.online^
+||swtelxqxiirgb.website^
 ||swurve.com/affiliates/
 ||swwcyk.ahaber.com.tr^
 ||swwcyk.atv.com.tr^
@@ -123610,6 +123911,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||synthesiswinterindeed.com^
 ||synthesizescarecrow.com^
 ||synusiapanaman.cfd^
+||synwnhygzwnvn.website^
 ||synyvfhkotldg.online^
 ||syophwynthyed.space^
 ||syphborlase.cfd^
@@ -124199,6 +124501,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tableheads.com^
 ||tableleaders.com^
 ||tablesafe.actonservice.com^
+||tabletfirmly.cyou^
 ||tabloidincapable.com^
 ||taboola.com/gtm/
 ||taboola.com/vpaid/
@@ -124231,6 +124534,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tafdi*.com/ad*.js
 ||tafdi4.com/*.mp4
 ||tafdiywfnavss.site^
+||taffetyyoe.click^
 ||taffiasmarxian.com^
 ||tag-manager.playbuzz.com^
 ||tag.agrvt.com^
@@ -124343,6 +124647,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tailleslorum.com^
 ||tailoredcopy.com^
 ||tailorydemele.com^
+||tailpuya.com^
 ||tailscale.com/api/rudderstack-proxy/
 ||tailsweep.com^$third-party
 ||tailtarget.com^$third-party
@@ -124771,6 +125076,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||taroads.com^$popup
 ||tarocsshove.cfd^
 ||tarotaffirm.com^
+||tarqivo.com^
 ||tarrasspumpman.click^
 ||tarrescurioso.com^
 ||tarriedotertwelve.cyou^
@@ -124805,6 +125111,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tatlershannon.com^
 ||tatoggma.in^
 ||tatoosbene.cfd^
+||tatopksraaqsw.site^
 ||tatpek.com^
 ||tatrck.com^$document
 ||tatrck.com^$popup
@@ -124926,6 +125233,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tcpcharms.com^
 ||tcpglvrgiaezc.website^
 ||tcpqpwuedappll.com^
+||tcsoxnjvhrizn.website^
 ||tcsqcikxilqfq.site^
 ||tcsqvqblsbsbl.online^
 ||tctepwisejwvc.site^
@@ -125155,6 +125463,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tegleebs.com^$popup
 ||teho.visma.fi^
 ||tehseelaves.com^
+||tehuecoethylic.cyou^
 ||teijgy.herveleger.com^
 ||teimyesrhvruc.space^
 ||teindsfritt.com^
@@ -125224,6 +125533,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tellapart.com^$third-party
 ||tellerreport.com/react/pixel
 ||telliesmawks.com^
+||tellinagleyde.cfd^
 ||telllwrite.com^
 ||tellows.jp/ping.php
 ||tellsorganfederal.com^
@@ -125280,6 +125590,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tendrongiantry.com^
 ||teneralavarice.cfd^
 ||tenetyeggman.com^
+||tenfashions.com^
 ||tengointernet.actonservice.com^
 ||tenhourweek.com^
 ||teniacites.com^
@@ -125320,6 +125631,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||teracom.actonservice.com^
 ||teracreative.com^
 ||teraes.hgreg.com^
+||teralakism.com^
 ||teralog.techhub.co.kr^
 ||terbit2.com^
 ||terbit2.com^$popup
@@ -125476,6 +125788,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tetoolbox.com^$third-party
 ||tetori-colorme.com/share/js/tracking.js
 ||tetqudyeycomy.site^
+||tettauckxtnzr.space^
 ||tettvlflcprdr.site^
 ||tetvxsedkmlgh.site^
 ||teucrisiwashhasten.cfd^
@@ -125599,6 +125912,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||thankdilapidation.com^
 ||thankfulbelt.com^
 ||thankfuldirection.com^
+||thankfulfalcon.com^
 ||thankfulscarf.com^
 ||thanks.is^
 ||thanks.olivesitter.com^
@@ -125894,6 +126208,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||thscore.fun/mn/
 ||thsgrsbqklxiw.online^
 ||thsnvv.hollywoodschaukel-paradies.de^
+||thtadnet.com^
 ||thtk.temu.com^
 ||thtrsihwdznav.site^
 ||thuafchfrny.com^
@@ -126390,6 +126705,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tkedzboduiisv.space^
 ||tkelq.genesys.com^
 ||tkezmosteaf.in^
+||tkfragmhqegjy.site^
 ||tkgaws.seokplant.com^
 ||tkgkobgpcislx.store^
 ||tkiacmhhaob.in^
@@ -126458,6 +126774,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tlojzxvxmjiti.space^
 ||tlpvbxfqcwviq.website^
 ||tlqndgnfgmeue.site^
+||tlqy6io14v7zxm.rest^
 ||tlrkcj17.de^
 ||tlrzavbrosrsv.space^
 ||tls.thelibrarystore.com^
@@ -126696,6 +127013,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tomatoqqamber.click^
 ||tomatoqqamber.click^$popup
 ||tombgenemajor.com^
+||tombletgangessice.cfd^
 ||tombsspinner.com^
 ||tomecards.com^
 ||tomefine.com^
@@ -127107,6 +127425,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tqvozybmajoya.site^
 ||tqwsedyecfayh.site^
 ||tqxpnv.bauhaus.info^
+||tqykuwbtkmboq.space^
 ||tqzkpqefezztt.space^
 ||tr-boost.com^
 ||tr-boost.com^$popup
@@ -129588,6 +129907,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||trainspoetry.com^
 ||trainyourlab.com^
 ||traitorpretextherein.com^
+||traitsarrearssultone.cyou^
 ||trajetmagnetschiller.cfd^
 ||traka8.crypto-mall.org^
 ||trakaff.net^
@@ -130322,6 +130642,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||troublesomepursuing.com^
 ||troutpeskynest.com^
 ||trovo-tag.com^
+||trowanehedges.rest^
 ||trpartners.io^$popup
 ||trplayer.site/vast.php
 ||trpool.org^
@@ -130507,6 +130828,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||tshvyovuuyxyh.site^
 ||tsite.jp/static/analytics/
 ||tsj0.madeindesign.com^
+||tsjaputfgrioa.online^
 ||tsk4.com^$third-party
 ||tsk5.com^$third-party
 ||tsliat.medme.pl^
@@ -130586,6 +130908,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ttoqvluihdcbr.site^
 ||ttp9juy356nnq5.cfd^
 ||ttpbpjxcpdcep.website^
+||ttpikkvfmcxlh.site^
 ||ttrk.io^
 ||ttsfflsjrsnob.website^
 ||tttcaoetcuosk.space^
@@ -130597,6 +130920,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ttwxygpmhutqp.site^
 ||ttxkxmieazqwq.site^
 ||ttzmedia.com^
+||tu6votbto55w4z59m.rest^
 ||tuagol.gartenmoebel.de^
 ||tuagvwgkmg.com^
 ||tuaregalytes.cyou^
@@ -131155,6 +131479,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||u51o6pqk.xyz^
 ||u5e.com^$third-party
 ||u5s5.com^
+||u5s5.com^$popup
 ||u652.myplainview.com^
 ||u655vlo5.xyz^
 ||u7ntvbrt43cw3k2j7je.cfd^
@@ -131349,9 +131674,11 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||udemy.com/api-2.0/ecl
 ||udggmzfrdhxcs.site^
 ||udgrbq.malwarebytes.com^
+||udgxuhjdkjsnd.online^
 ||udgzgdb.com^
 ||udicje.perrys.co.uk^
 ||udinifleandhra.qpon^
+||udjdiplicvpjn.space^
 ||udkcrj.com^$third-party
 ||udkjmuapwttdq.website^
 ||udknsbanxlrfh.site^
@@ -131410,6 +131737,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uerbcssuraiyf.space^
 ||ues.kicker.de^
 ||uestat.video.qiyi.com^
+||uetypsuvrutne.space^
 ||ueuee.com^
 ||ueugcuoemyzan.online^
 ||ueujvfjkukeqf.website^
@@ -131511,6 +131839,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uhaqlawtipokn.website^
 ||uhbukustoolrw.online^
 ||uhbzffgjbaqlu.space^
+||uhcjmheehtfow.space^
 ||uhd5nn09mgml.fort-shop.kiev.ua^
 ||uhdokoq5ocmk.com^
 ||uhdwoycyionrz.space^
@@ -131589,6 +131918,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uintejnckluoy.online^
 ||uioivglpkralei.com^
 ||uiopkl.com^
+||uiovybajlrzec.space^
 ||uirfrlwjizqjo.site^
 ||uirjvrebipgfu.site^
 ||uisrrspyanjup.store^
@@ -131752,6 +132082,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ulxmuuyqupmde.online^
 ||ulxxgzszgogop.online^
 ||um.contentstudio.io^
+||um2oigsy.xyz^
 ||umagccwbbjlne.space^
 ||umahvvivrpbfx.online^
 ||umami.*/script.js|$script
@@ -131766,6 +132097,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||umazvs.raybiotech.com^
 ||umbel.com^$third-party
 ||umbelcannons.com^
+||umbonalplashet.com^
 ||umbosfondues.cfd^
 ||umbretturb.com^
 ||umbrilkanae.qpon^
@@ -131833,6 +132165,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||unagingvb.shop^
 ||unahura.qpon^
 ||unakinloggin.com^
+||unalivemamluk.cyou^
 ||unalytics.top^$third-party
 ||unami.delt.io/script.js
 ||unampleshrups.click^
@@ -131864,6 +132197,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||unbrownunflat.com^
 ||unbulkydewer.qpon^
 ||unbungpalter.click^
+||unbushvarefrizzy.cfd^
 ||unbuxomeyrant.qpon^
 ||uncadyaewiajd.online^
 ||uncanedraisons.com^
@@ -132162,6 +132496,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||unsettledradiator.com^
 ||unshaveparaphs.com^
 ||unshutcaitiff.com^
+||unsicksitu.com^
 ||unsightlyaffect.pro^
 ||unsizedeffray.com^
 ||unskilfulunpredictable.com^
@@ -132225,6 +132560,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||unweavederiv.com^
 ||unwelcometown.com^
 ||unwelthterai.cyou^
+||unwetpantasdietic.cyou^
 ||unwieldyhealth.com^
 ||unwieldyimpulse.com^
 ||unwieldyplastic.com^
@@ -132251,6 +132587,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uohsqzovikvyr.online^
 ||uoizyoqicwwyo.space^
 ||uojmdgacsagrp.site^
+||uojmfkqolclhk.online^
 ||uojpjo.miin-cosmetics.com^
 ||uojybigasgycc.site^
 ||uokaxbyfrkmnb.website^
@@ -132288,6 +132625,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||upbidshamer.cfd^
 ||upbindsswythe.com^
 ||upboresoutar.com^
+||upbornepacks.cfd^
 ||upcityarles.com^
 ||upcnwmzezblyr.website^
 ||upcomingperusehike.com^
@@ -132304,6 +132642,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||updates.gaylordhotels.com^
 ||updomeodontic.qpon^
 ||updosflusher.cfd^
+||updriedglobose.com^
 ||updservice.site^
 ||upeayz.eksisozluk.com^
 ||upeyganbolar.cfd^
@@ -133159,6 +133498,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||utqsamjgxtrhv.website^
 ||utrack.hexun.com^
 ||utraff.com^$third-party
+||utriculcagefulblabber.cfd^
 ||utrocaadrboym.space^
 ||uts.auction.co.kr^
 ||utsgw.auction.co.kr^
@@ -133264,6 +133604,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uvrymdbcocnvl.space^
 ||uvtbimseazfye.site^
 ||uvtwcxrwiibvy.online^
+||uvularhurrertittles.cfd^
 ||uvularsbrogue.com^
 ||uvveosxckqell.site^
 ||uvvf6lzhlfgmem.cfd^
@@ -133315,6 +133656,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uxirxhplkjpke.website^
 ||uxitlzusizsfk.space^
 ||uxjbffdmqinye.site^
+||uxkhagmpzsbsq.space^
 ||uxkpztjxinsne.site^
 ||uxkurx.sportsmansguide.com^
 ||uxlatokhcopcs.site^
@@ -133325,6 +133667,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||uxpjzndoedoha.website^
 ||uxplora.davivienda.com^
 ||uxqzcu.raunt.com^
+||uxrjwjxpteefu.website^
 ||uxrwxlja.com^
 ||uxsdrsxdjglvy.space^
 ||uxsyynwodf.com^
@@ -133428,6 +133771,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||v3cdn.net^$third-party
 ||v5mtuln578i8c2lir91754i77z.cfd^
 ||v6rxv5coo5.com^$popup
+||v77yjwi1bu9nr1fz.cfd^
 ||v7lz1r586rh7eur3guthbj.cfd^
 ||va-endpoint.com^$third-party
 ||va.tawk.to/log
@@ -133640,6 +133984,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||vbvwcpowriyyo.space^
 ||vbwglrdlxyqwt.online^
 ||vbxsxpqqjoyae.site^
+||vby357tugebu66y3h.rest^
 ||vbzhuivtdeaua.site^
 ||vbzmntworwdqt.website^
 ||vcaltfivskzon.online^
@@ -133966,6 +134311,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||vfo.voyage-prive.co.uk^
 ||vfo4.carrefour-banque.fr^
 ||vfojvcbvfbekp.online^
+||vfokhxiptwdpx.website^
 ||vfovdawtkslmt.site^
 ||vfpdbwwrvkecy.store^
 ||vfreecams.com^$third-party
@@ -134324,6 +134670,8 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||violentlybashfulpert.com^
 ||violetcommercial.com^
 ||violetdemise.com^
+||violetdrizzle.info^
+||violetdrizzle.mobi^
 ||violetlimitdownstairs.com^
 ||violettrail.pro^
 ||violtantlevroom.cfd^
@@ -134606,6 +134954,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||vlabddfdsgein.space^
 ||vlauqfbnfigdk.site^
 ||vlbaofouiipjg.site^
+||vlcxzfozsiwhn.website^
 ||vldukhscbnhsl.site^
 ||vleqrwluxgslv.online^
 ||vlexokrako.com^$popup
@@ -134946,6 +135295,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||vronog.com^
 ||vroom.be^*/stats.js?
 ||vroom.be^*/stats.php?
+||vrowswhatnotkermis.cfd^
 ||vrpnfrtnemmbb.space^
 ||vrsmqepitnwfa.online^
 ||vrssptskkihvn.site^
@@ -135211,6 +135561,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||vxzmrvmaugiuf.online^
 ||vy9fwpl1.xyz^
 ||vyafrcwiktfxf.space^
+||vyahvbtrxjuml.site^
 ||vyalyccsbpuse.space^
 ||vyaxpakflzzvt.space^
 ||vyazxenixrfog.space^
@@ -135224,6 +135575,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||vyhxgozjtaxyc.online^
 ||vyilmellyqbfs.online^
 ||vyjwxc.elemis.com^
+||vykvolrvsqeno.online^
 ||vylposmajvdes.site^
 ||vylrhxnitzghi.website^
 ||vynvpkurjcsef.online^
@@ -135385,6 +135737,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wabewxwoytqpi.website^
 ||wabffoesnkgda.online^
 ||wabgqrrsvdqza.space^
+||wabronagynary.cyou^
 ||wabsgz.studocu.com^
 ||wabsyederly.com^
 ||waceggtwvsqoz.online^
@@ -135490,6 +135843,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wandgleaming.com^
 ||wandzcdn.com^$third-party
 ||waneycany.com^
+||wangalamascled.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
 ||wangunsreplate.com^
@@ -136715,6 +137069,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||whollyeven.com^
 ||whollyindependentlylooking.com^
 ||whomnossxzkvi.online^
+||whompedjirgahtheo.cfd^
 ||whomyip.com^$third-party
 ||whoogled.com^
 ||whoopeecruppertwiners.qpon^
@@ -136942,6 +137297,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wiqqcwenkdkcl.website^
 ||wiqwxalxcjmsw.online^
 ||wiragsxauxran.online^
+||wirecache.io^
 ||wirecomic.com^
 ||wiredcarts.com^
 ||wiredforcoffee.com^
@@ -137062,6 +137418,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wkbrs1.tingyun.com^
 ||wkcltobnpuxtr.site^
 ||wkctj.baidu.com^
+||wkdkmhrvhgdgq.site^
 ||wkfjbrmbkdiqa.online^
 ||wkghcdvjmgspm.website^
 ||wkhimxmzsixtd.website^
@@ -137101,6 +137458,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wldyhwenmkmcv.website^
 ||wlepcrngxyydo.website^
 ||wlfmddrbvkocw.site^
+||wlfrlhtjdibif.online^
 ||wlgivooohhsen.space^
 ||wlgpiowclziox.space^
 ||wljmjoptxcish.online^
@@ -137874,6 +138232,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wvxudfshkgolb.site^
 ||wvyjicdtzesrd.website^
 ||wvyrjaskgtuxx.online^
+||wvyyuwtuefgdl.space^
 ||wvyzrjkcwqfut.site^
 ||wvzddr.quirumed.com^
 ||wvzoezmzjgixc.space^
@@ -138662,6 +139021,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||wxcpjtdrckkld.website^
 ||wxcurrpeywzyi.space^
 ||wxebye.aboutyou.hu^
+||wxfjvunmffdio.website^
 ||wxgmca.orthofeet.com^
 ||wxhbmaksealdf.online^
 ||wxhiojortldjyegtkx.bid^
@@ -138908,11 +139268,13 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||xbxtrmbiyoqje.site^
 ||xbykhyteaikob.site^
 ||xbylfjliltytf.space^
+||xbzoiljwuzlpf.website^
 ||xc8yfo8ll29t9l134bh.cfd^
 ||xcafe.com/js/script_new.js
 ||xcar.com.cn/exp/
 ||xcazgiktebquy.website^
 ||xcbaaofcfwrhc.website^
+||xccgwcsshrmrg.space^
 ||xccntpclgxpkn.space^
 ||xcdizpnjkxwsc.website^
 ||xcdtszsdpafzx.online^
@@ -139158,6 +139520,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||xhxmhs.ounass.ae^
 ||xhxqxgxcbdpsx.website^
 ||xhydzoav.in^
+||xhymitti.in^
 ||xhzlgrectlvsp.website^
 ||xhzrzyxlvuzpq.online^
 ||xhzwyppwkmudx.site^
@@ -139260,6 +139623,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||xkbqnlzzkcdbh.site^
 ||xkcjchvzhrtio.com^
 ||xkcsdxyexvzgj.site^
+||xkcuyldfvfxey.online^
 ||xkddvf.gigantti.fi^
 ||xkfygwyqbecbr.online^
 ||xkgtxj.edomator.pl^
@@ -139462,6 +139826,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||xoqrvickxqjgc.online^
 ||xorccgkevuhig.space^
 ||xoriamlglyxfm.website^
+||xoruyvtefblzh.online^
 ||xorxfgokyiygg.online^
 ||xosnteewpgzmh.website^
 ||xoubuywanqskg.website^
@@ -139750,6 +140115,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||xvideos.name/istripper.jpg
 ||xviggvimgldin.website^
 ||xviperonec.com^
+||xvjucbuxxddal.website^
 ||xvkseveojmvjk.space^
 ||xvmedletulrab.space^
 ||xvmzbkpppasoe.online^
@@ -139932,6 +140298,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||xznjmpdfeooje.space^
 ||xznkqochfqjdv.website^
 ||xzoxfwmmnnnjfv.com^
+||xzpottvpuhgom.site^
 ||xzqpz.com^
 ||xzsvornpknvxj.space^
 ||xztqfj.dreamvs.jp^
@@ -139956,6 +140323,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||y5kvsuy8wr7c.com^
 ||y6iet9bunjerl62fn598wmq24o84jjwbolz38.cfd^
 ||y6ij11oqkbvh2rey3wpvwvcwczfin8rb2.cfd^
+||y6j7lxz72182jo.rest^
 ||y738.nhregister.com^
 ||y7bo6nwk.xyz^
 ||y7yxmr4j5wjertul2wt7hr9kpgly4o.cfd^
@@ -140064,6 +140432,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yaqauxdsyigca.site^
 ||yaqdcfkkxjqkc.space^
 ||yardanghypnic.cyou^
+||yardernooked.com^
 ||yardexhumerthymyl.cyou^
 ||yardianalytics.com^
 ||yardr.net^
@@ -140162,6 +140531,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ychzstwtofebq.space^
 ||ycjhuh.stripe-club.com^
 ||yckzwrlrapwbk.site^
+||yclosetjlffru.online^
 ||ycnvuhcrdomqz.space^
 ||ycoxikgxkmddm.online^
 ||ycpyogsrcovxq.online^
@@ -140338,6 +140708,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yfkbdckdvrjvm.space^
 ||yfkclv.asianetnews.com^
 ||yfldcanampeev.online^
+||yflzkeglahaxp.website^
 ||yfmspbyxuljgs.site^
 ||yfmuirliiowtm.site^
 ||yfovokduwyp.com^
@@ -140566,6 +140937,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ykubfwztpzpvg.website^
 ||ykveifvdzadrl.online^
 ||ykvlhxlrdqzjw.website^
+||ykvnnpnblexxg.website^
 ||ykvxihvpffaoo.site^
 ||ykvzcy8zx73vqm.rest^
 ||ykwluibrttvrk.site^
@@ -140611,6 +140983,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yltbizyrsenze.online^
 ||yluezdmctyiuj.site^
 ||yluxevvjtbbzj.website^
+||ylvtmrlt6fe7hi5nh.cfd^
 ||ylx-1.com^
 ||ylx-3.com^
 ||ylx-4.com^
@@ -140634,6 +141007,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ymhxbjocfccte.com^
 ||ymhzywtdnrsta.site^
 ||ymicwnvwtbfvb.online^
+||ymimi1p3by6ny1ogpb7tjlxh.cfd^
 ||ymixhrbjlqyxt.space^
 ||ymixqb.nationalgeographic.com^
 ||ymjmhzbf96ol4mn.cfd^
@@ -140672,6 +141046,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ynemmp.goertz.de^
 ||ynemqgebtqzkc.site^
 ||ynet.co.il/gpt/
+||ynfcjgnrtztgl.website^
 ||yngnwe.8division.com^
 ||ynhafvxotzgyw.online^
 ||ynjcztxozetqx.site^
@@ -140725,6 +141100,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yohle.com^
 ||yohxkdhlsmvue.website^
 ||yoi05.youthorganizing.net.jumia.ci^
+||yoi5bxipuoucw549w7iuvq5qjv.cfd^
 ||yoifwi.levi.com.ph^
 ||yoiku-sub.yoiku.support^
 ||yoimeuyjstcyw.space^
@@ -140774,6 +141150,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||youboranqs01.com^
 ||youcandrawanything.com^
 ||youdenparuras.com^
+||yougamma.com^
 ||yougetwhatyoupayfor.net^
 ||yougottet.com^
 ||youhavequited.com^
@@ -140934,6 +141311,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yqantasacylcf.site^
 ||yqaxvu.leilian-online.com^
 ||yqbbainsbsqmb.online^
+||yqdrqodsptkpq.online^
 ||yqeaelhqycxcp.website^
 ||yqepkjcpcxnay.space^
 ||yqeshhkcliqgh.website^
@@ -140942,6 +141320,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yqhbbppxapnzx.site^
 ||yqhzzrmwbdgxo.online^
 ||yqigli.tourlane.de^
+||yqimfebwvumsp.site^
 ||yqjmtiuooduls.com^
 ||yqkpihoutfeef.website^
 ||yqkwcllyovqko.site^
@@ -141012,6 +141391,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||ysmdgkfncqxko.online^
 ||ysoarfptqslwc.website^
 ||ysrrzgku6tar.us.themoneytizer.com^
+||yssfilludzugm.site^
 ||yst4.muchoviaje.com^
 ||ysuwrg.meritocomercial.com.br^
 ||yswrwlzzbhqjs.site^
@@ -141272,6 +141652,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yysqrv.berge-meer.de^
 ||yysupnvlmqddp.site^
 ||yyuaksepmz.com^
+||yyuoaaxcebkfj.site^
 ||yyvvkczsfrlkn.online^
 ||yywdph.multu.pl^
 ||yywkaozqywjqux.com^
@@ -141289,6 +141670,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||yzcpqa.gumtree.com^
 ||yzdljh.clarins.ca^
 ||yzdltz.pricerunner.dk^
+||yzeqvqwdvsqno.space^
 ||yzgusvurnixsg.space^
 ||yzhkhzvaxytgk.online^
 ||yzhtcimcfoiza.site^
@@ -141346,6 +141728,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||zacygnygluawn.site^
 ||zacyncoewayan.site^
 ||zadlclqnequke.site^
+||zadopqzajrah.in^
 ||zafossbwimwu.in^
 ||zafsayaexptas.online^
 ||zagkozkvrqojx.online^
@@ -141459,6 +141842,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||zborqhpkcjsao.site^
 ||zbpedfvcsdchd.space^
 ||zbporn.com/ttt/
+||zbpralfctfgjj.site^
 ||zbqzsgtqyzmid.website^
 ||zbrcjcdwsofu.com^
 ||zbrfde.ozmall.co.jp^
@@ -141469,8 +141853,10 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||zbtanbbfzeihz.space^
 ||zbtsrmgjkztyp.online^
 ||zbuoaladqqhwl.site^
+||zbvdptpwrkwkc.online^
 ||zbweattfkwerz.space^
 ||zbwmshazbktkx.website^
+||zbxkodxbkldoq.site^
 ||zbyziyxwiggsj.site^
 ||zbzfzftwtifyv.online^
 ||zbzgicdslmeoj.online^
@@ -142027,6 +142413,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||zmqjwpuftbdsj.site^
 ||zmrdjhej.com^
 ||zmrmnxrykntyd.site^
+||zmsbredrszniq.space^
 ||zmtqdeijsqyjj.website^
 ||zmwoclhxaxwuc.website^
 ||zmwrbpghsmkgx.online^
@@ -142071,6 +142458,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||znutlgbuoivtq.site^
 ||znuzsttrjyeir.site^
 ||znwtactvshtov.site^
+||znxiebilgqwfk.site^
 ||znxifrpxsmuak.space^
 ||znypnplxeanxw.online^
 ||znzkcgjognscp.space^
@@ -142406,6 +142794,7 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||zusvfq.otorapor.com^
 ||zutdhkwkm.com^
 ||zutwucwehchzl.site^
+||zutzftoqfcjwk.site^
 ||zuujydolvhkzi.site^
 ||zuukxvvp.com^
 ||zuvjenxhmiuhj.space^
@@ -142601,5 +142990,5 @@ zstacklife.com#@#[href^="https://zstacklife.com/"] img
 ||zzybrnbumgxif.space^
 ||zzzmxvoxooaat.site^
 ! dodo-liste: filtreler
-! dodo-zaman: 1795870796
-! dodo-imza: 1 eng1CQGSx2ICPojyJdv/12sTd+skkgsiF3FH3SsFzkRTYlCQDSdhlsYhvr6YLVZFUdF+b6TD7kDdfM6o1/D1CROd44m+yLBpA8m8VL9r3r9wPFV25WP8GbJWuv17RK7ipjQRgqyc+EX6yaUhPiUfAseUX9FqmSy3QqIYMgJkdlC/FYoG937WwAOami/xgyElnUzsqCz9oTgkODQItwn38G5LO0WwIoPikdiyP0iz9B84T79DLcos8b1dyrCCRydB0Dfw1Ksk4/ulB9WM3vmmVEz0PSY49Wrr+5pOpbC0pcpxZ3s6RFfzzfCp45rGfeLbrlXaF7XYochLvw7TNcIMo0pymuTGyHVurhjkN6mxyfumwjzevM3Bhp4qRgDwOnL6UDbSGoX3C9aKKDD+mkvevVlcj8PW0d//IMLqAPOe1maPvwGsn21krICqxuEISjorQWMclv95nIBvww6oBsIgSmm6EElRPoa0IQtsQBbjN/azf9SAyK5sJQHt5b6hV549
+! dodo-zaman: 1795958712
+! dodo-imza: 1 cfvobchYuffzn6ubs0lImXwDG1q7ZwK+wURezW2KMlpPbeCV3AfpmO3eVDBE0vEMJMFF6j9VWPHhIuczYQ3tZj7CxbMpmrAtv1k7OiIvB8Xe6jU8pORuueenYBpaMRPlSTxx6zDLHMWcwaTPr5zmF19DtygOsP9OFZZ0KWbJt7Lf/EEUiQXcc9f+GZuIEcnmIrsVE1nK9ScG9AMqSHo4XCo5cu+WfGtIT+UUqp2jIHeDARAPQ5ES0q9mJhRQD6wlXB9pcqtFJ7fkuxnggM2zJyUXOufFRYx50cCCYsPRz7//GxSqv1ie5wgVAgzM8iHz1I/h8J5wQ8AyFtN4An3ktsXNRzoroF5B+IvFC0EJDQcbAuSmv+vti7qKNtMOY8VktCbikNR/pxQqyGV8giaAZ81USazQdGECK92EgVbdr/n+Gl2HrfxPljB3EidB9oDeANURFNfOxvNdBoligUWWCwHw2fAbwlUJ1CVcGJVlRjCtuC2QJufuQ9S3OQd4yHRj

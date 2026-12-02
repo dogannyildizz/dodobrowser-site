@@ -12,6 +12,11 @@
 # which values. Others (every site, trusted-*, names the program lacks) go.
 # DodoBrowser 1.0.0 skips these lines (FilterEngine.SafeSelector: "+js").
 # Comments go too. A file too small or too big is not published.
+# Each list's rules under a line naming it (30 Nov 2026, K3; the user's yes): "! Kaynak: easyprivacy",
+# "! Kaynak: easylist", "! Kaynak: adguard-turkce", "! Kaynak: dodobrowser" (our own lines). The program
+# tells an ad from a tracker by it (src\FilterEngine.cs SourceOf); a rule in two lists stays in the first
+# section, EasyPrivacy first (privacy first: one in both is a tracker). Each section sorted, no line twice.
+# A "!" line is a comment to every DodoBrowser: an older one reads the list as before.
 set -euo pipefail
 cd "$(dirname "$0")"
 declare -A src=(
@@ -19,7 +24,6 @@ declare -A src=(
   [easyprivacy]="https://easylist.to/easylist/easyprivacy.txt"
   [adguard-turkce]="https://filters.adtidy.org/extension/ublock/filters/13.txt"
 )
-: > filtre.tmp
 versions=""
 # The program's fixes, by every name the lists use (keep in step with FilterEngine.FixNames).
 fixnames='set-constant|set|abort-on-property-read|aopr|abort-on-property-write|aopw|abort-current-script|acs|abort-current-inline-script|acis|abort-on-stack-trace|aost|addEventListener-defuser|aeld|no-setTimeout-if|nostif|setTimeout-defuser|no-setInterval-if|nosiif|setInterval-defuser|adjust-setTimeout|nano-stb|nano-setTimeout-booster|adjust-setInterval|nano-sib|nano-setInterval-booster|no-window-open-if|nowoif|window\.open-defuser|prevent-fetch|no-fetch-if|no-xhr-if|prevent-xhr|remove-attr|ra|remove-class|rc|set-attr|remove-node-text|rmnt|json-prune|set-local-storage-item|set-session-storage-item|set-cookie|remove-cookie|cookie-remover|m3u-prune'
@@ -39,44 +43,54 @@ keep_standins() {
     | S="$standin" C="$changers" awk '{ t = $0; sub(ENVIRON["S"], ",", t); if (t !~ ENVIRON["C"]) print }' || true
 }
 for name in easylist easyprivacy adguard-turkce; do
+  : > "$name.filt"
   curl -fsSL --max-time 120 "${src[$name]}" -o "$name.tmp"
   v=$(grep -m1 -E '^! (Version|Last modified):' "$name.tmp" | sed -E 's/^! (Version|Last modified): *//' || true)
   versions="$versions $name=${v:-?}"
   # Site fixes: named sites only (no ~site, no /pattern/; "name.*" is a site), our names only.
   tr -d '\r' < "$name.tmp" \
     | grep -E "^[a-z0-9][a-z0-9.,*-]*#@?#\+js\((($fixnames)[,)]|\))" \
-    >> filtre.tmp || true
+    >> "$name.filt" || true
   tr -d '\r' < "$name.tmp" \
     | grep -v -E '^[[:space:]]*(!|\[|$)' \
     | grep -v -E '##\+js|#@#\+js|#%#|#@%#|#\$#|#@\$#|#\?#|#@\?#|\$\$|\$\@\$' \
     | grep -v -E "$changers" \
-    >> filtre.tmp
-  tr -d '\r' < "$name.tmp" | grep -v -E '^[[:space:]]*(!|\[|$)' | keep_standins >> filtre.tmp
+    >> "$name.filt"
+  tr -d '\r' < "$name.tmp" | grep -v -E '^[[:space:]]*(!|\[|$)' | keep_standins >> "$name.filt"
   rm "$name.tmp"
 done
 # Lines that break a site (filtre-istisnalari.txt, 10 Oct 2026): taken out as they are;
 # "+ rule" lines are our own rules added (data only: no script rule, its exception is fine).
+: > dodobrowser.filt
 if [ -f filtre-istisnalari.txt ]; then
   tr -d '\r' < filtre-istisnalari.txt | grep -v -E '^[[:space:]]*(#|$)' > istisna.tmp || true
   grep -v -E '^\+ ' istisna.tmp > cikar.tmp || true
   if [ -s cikar.tmp ]; then
-    grep -v -x -F -f cikar.tmp filtre.tmp > filtre2.tmp || true
-    mv filtre2.tmp filtre.tmp
+    for name in easylist easyprivacy adguard-turkce; do
+      grep -v -x -F -f cikar.tmp "$name.filt" > filtre2.tmp || true
+      mv filtre2.tmp "$name.filt"
+    done
   fi
   # Our own lines go through the same filters as the lists' (10 Oct review, K24): no line
   # that runs a script or changes what a site sends, even by a slip of ours.
   grep -E '^\+ ' istisna.tmp | sed 's/^+ //' \
     | grep -v -E '##\+js|#%#|#@%#|#\$#|#@\$#|#\?#|#@\?#|\$\$|\$\@\$' \
-    | grep -v -E "$changers" >> filtre.tmp || true
+    | grep -v -E "$changers" >> dodobrowser.filt || true
   rm -f istisna.tmp cikar.tmp
 fi
-count=$(wc -l < filtre.tmp)
+# The sections, in this order; each sorted, a line already in an earlier section left out.
+order="easyprivacy easylist adguard-turkce dodobrowser"
+: > filtre.sorted
+for name in $order; do LC_ALL=C sort -u "$name.filt" > "$name.s"; done
+awk 'FNR == 1 { print "! Kaynak: " substr(FILENAME, 1, length(FILENAME) - 2) } !($0 in seen) { seen[$0] = 1; print }' \
+  $(for name in $order; do echo "$name.s"; done) > filtre.sorted
+count=$(grep -c -v '^! Kaynak: ' filtre.sorted || true)
 if [ "$count" -lt 50000 ] || [ "$count" -gt 400000 ]; then
   echo "Filtre listesi beklenmedik boyutta ($count satir), yayinlanmadi." >&2
   exit 1
 fi
 # The header count is the file's real line count, after duplicates are removed:
-# the 7 header lines written first, the "! Satir:" line itself, and the unique rules.
+# the 7 header lines written first, the "! Satir:" line itself, and the sections (their "! Kaynak:" lines too).
 {
   echo "! DodoBrowser filtre listesi: EasyList, EasyPrivacy, AdGuard Turkish filter (betik calistiran kurallar cikarildi; site duzeltmeleri sadece programdakilerin adi ve degerleri)"
   echo "! EasyList ve EasyPrivacy: https://easylist.to (GPL-3.0 ya da CC BY-SA 3.0, The EasyList authors)"
@@ -86,7 +100,6 @@ fi
   echo "! DodoBrowser degisiklik tarihi (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "! Degisiklikler: kaynaklar birlestirildi, desteklenmeyen kurallar ve liste/filtre-istisnalari.txt satirlari suzuldu."
 } > filtre.bas
-sort -u filtre.tmp > filtre.sorted
 unique=$(wc -l < filtre.sorted)
 headcount=$(wc -l < filtre.bas)
 total=$((unique + headcount + 1))
@@ -95,5 +108,5 @@ total=$((unique + headcount + 1))
   echo "! Satir: $total"
   cat filtre.sorted
 } > filtreler.txt
-rm filtre.tmp filtre.sorted filtre.bas
+rm -f filtre.sorted filtre.bas *.filt *.s
 echo "Filtre listesi: $total satir ($versions )"

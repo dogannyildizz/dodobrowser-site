@@ -1,0 +1,245 @@
+/* DodoBrowser's site: the one stylesheet of every page (TR and EN): the home page, the details
+   page, the feature pages, privacy, security, Android and 404. A page keeps a <style> only for
+   the logo's rules (logo\logo-yap.py writes them there) and for a part no other page has.
+   Quiet luxury, direction A (arastirma\tasarim\sessiz-luks-karar.md, tasarim-standardi.md
+   "Yön A ölçüleri"): the site wears the program's own leaf. Ink is the one main button and the
+   words; brass only where the visitor is (the focus ring, the page they are on). No pill, no
+   shadow, no card: parts are parted by a hairline. Nothing moves by itself; only a question's
+   answer slides open when the visitor opens it.
+   Colours are start\dodo.css's roles under the same names and values (unit RL10 compares them),
+   corners its scale (unit RL13), headings its voice (unit RL13b). No script, no font or file from
+   another server. */
+:root {
+  --bg: #F4F1EB;               /* dodo.css --bg-bottom: the leaf */
+  --ink: #1C1A17;
+  --muted: #5C564D;
+  --accent: #7A5A28;           /* brass: the page you are on */
+  --accent-strong: #7A5A28;    /* the focus ring */
+  --button: #1C1A17;           /* the one main button: ink, its words the leaf */
+  --button-hover: #3A3732;
+  --on-button: #F4F1EB;
+  --input-border: #858179;     /* a quiet button's edge, 3:1 on the page */
+  --card-border: rgba(28, 26, 23, .13);    /* hairlines between parts */
+  --row-hover: #E8E4DD;        /* a quiet button under the mouse */
+  --chip: #E8E4DD;             /* the command box, a table's head */
+  --brand: #1C1A17;            /* "DodoBrowser" in the logo */
+  /* Corners and heights: dodo.css's scale (K1). */
+  --r-xs: 4px; --r-row: 6px; --r-sm: 8px; --r-md: 10px;
+  --h-sm: 32px; --h-lg: 40px;
+  /* Motion: the program's table (start\ortak.js, Motion.cs; unit G12). */
+  --egri: linear(0, .0012, .0086, .0266, .0579, .1035, .1631, .2352, .3174, .4069, .5, .5931, .6826, .7648, .8369, .8965, .9421, .9734, .9914, .9988, 1);
+  --sure-boy: 240ms;
+  --sure-renk: 150ms;
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  /* The heading voice, as in the program (dodo.css --font-voice); off Windows a serif of the system. */
+  --font-voice: "Sitka Heading", "Sitka Subheading", "Sitka Text", Sitka, Georgia, serif;
+  color-scheme: light;
+  interpolate-size: allow-keywords;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #201E1B;
+    --ink: #EDE7DC;
+    --muted: #A69E91;
+    --accent: #CDA86C;
+    --accent-strong: #CDA86C;
+    --button: #EDE7DC;
+    --button-hover: #D6D0C5;
+    --on-button: #1C1A17;
+    --input-border: #7E7B74;
+    --card-border: rgba(237, 231, 220, .12);
+    --row-hover: #2C2A27;
+    --chip: #2C2A27;
+    --brand: #EDE7DC;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+/* The footer sits at the window's foot on a short page (404) too. */
+body {
+  display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh;
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; text-wrap: pretty;
+}
+/* Headings speak in the voice, at its one weight; never bold (K1). */
+h1, h2 { margin: 0; font-family: var(--font-voice); font-weight: 400; letter-spacing: 0; text-wrap: balance; }
+p, ul, ol, dl, dd, figure { margin: 0; }
+b, strong { font-weight: 600; }
+img { display: block; max-width: 100%; height: auto; }
+/* Links as in DodoBrowser (dodo.css): ink, no line; a name inside a sentence is semibold, so the
+   colour is not its only cue (WCAG 1.4.1). Under the mouse it goes quiet, never brass. */
+a { color: var(--ink); font-weight: 600; text-decoration: none; border-radius: var(--r-xs); transition: color var(--sure-renk) ease; }
+a:hover { color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 2px; }
+.wrap { width: min(1120px, 100% - 32px); margin-inline: auto; }
+main { flex: 1 0 auto; }
+.alt { flex: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Top bar: the horizontal logo, the details page, the language. The same on every page. */
+.ust { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; min-height: 64px; }
+/* The logo standard (marka\LOGO-STANDARDI.md): font-size is the capitals' height, the leaf is as tall (1em), the gap .375 of it. */
+.logo { display: inline-flex; align-items: center; gap: .375em; font-size: 16px; color: var(--ink); --logo-dodo: var(--brand); }
+.logo:hover { color: var(--ink); }
+.logo .simge { width: 1em; height: 1em; flex: none; }
+.sag { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.sag a { display: inline-flex; align-items: center; min-height: var(--h-sm); padding: 0 8px; color: var(--muted); font-weight: 400; }
+.sag a:hover { color: var(--ink); }
+.sag a[aria-current] { color: var(--ink); font-weight: 600; }
+.dil { display: flex; gap: 4px; }
+
+/* The one main button (dodo.css .btn.primary): ink, the leaf's words, the box's corner. */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: var(--h-lg); padding: 0 20px;
+  border: 1px solid var(--button); border-radius: var(--r-sm); background: var(--button); color: var(--on-button);
+  font-size: 14px; font-weight: 600;
+  transition: background-color var(--sure-renk) ease, border-color var(--sure-renk) ease;
+}
+.btn:hover { border-color: var(--button-hover); background: var(--button-hover); color: var(--on-button); }
+.btn:focus-visible { outline-offset: 3px; }
+/* A way to another page: a quiet button (dodo.css .btn.sm): an edge, a soft fill under the
+   mouse; brass only on the page you are on. */
+.hap {
+  display: inline-flex; align-items: center; min-height: var(--h-sm); padding: 0 12px; border: 1px solid var(--input-border);
+  border-radius: var(--r-sm); color: var(--ink); font-size: 13px; font-weight: 400;
+  transition: background-color var(--sure-renk) ease;
+}
+.hap:hover { background: var(--row-hover); color: var(--ink); }
+.hap[aria-current] { border-color: var(--accent); font-weight: 600; }
+.haplar { display: flex; flex-wrap: wrap; gap: 8px; }
+.not { font-size: 14px; color: var(--muted); }
+
+/* The program's screens, as they are; a hairline so a light screen keeps its shape on the light page. */
+.ekran img { border-radius: var(--r-sm); box-shadow: 0 0 0 1px var(--card-border); }
+
+/* Home: one sentence, one button, the program in the visitor's own theme. */
+.sahne { padding-top: 96px; text-align: center; }
+.sahne h1 { margin-inline: auto; max-width: 22ch; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.15; }
+.sahne .oz { margin: 24px auto 0; max-width: 46ch; font-size: 20px; line-height: 1.5; color: var(--muted); }
+.sahne .eylem { margin-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.sahne .ekran { margin: 72px auto 0; width: min(1280px, 100% - 32px); }
+
+/* A page of text: one 760 px column, as Dodo's own pages. The details page opens the same way
+   (.giris) above its wider screens. */
+.sayfa { width: min(760px, 100% - 32px); margin-inline: auto; padding: 64px 0 32px; }
+.giris { max-width: 760px; padding-top: 64px; }
+.sayfa h1, .giris h1 { font-size: clamp(28px, 3.2vw, 36px); line-height: 1.2; }
+/* A small line above the heading (the product's name) and under it (a date, a version). */
+.sayfa .ust-not { margin-bottom: 8px; }
+.sayfa h1 + .not { margin-top: 12px; }
+.sayfa h1 + .not + .not { margin-top: 4px; }
+.sayfa .oz, .giris .oz { margin-top: 16px; font-size: 18px; line-height: 1.6; }
+.sayfa .eylem, .giris .eylem { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.giris .not + .not { margin-top: 4px; }
+.giris .eylem + .not { margin-top: 16px; }
+.sayfa .ekran { margin-top: 48px; }
+.sayfa .ekran.kart img { width: min(400px, 100%); }
+.bolum { margin-top: 64px; }
+.bolum > h2 { font-size: 20px; line-height: 1.4; padding-bottom: 16px; border-bottom: 1px solid var(--card-border); }
+.bolum > p, .bolum > ul, .bolum > ol { margin-top: 16px; }
+.bolum ul, .bolum ol { padding-left: 24px; }
+.bolum li + li { margin-top: 8px; }
+.bolum li::marker { color: var(--muted); }
+.bolum .not, .bolum > .haplar { margin-top: 16px; }
+.diger { margin-top: 64px; }
+.diger p { font-size: 14px; color: var(--muted); }
+.diger .haplar { margin-top: 12px; }
+
+/* Details: the program's screens one after another, a label under each. */
+.galeri { display: grid; gap: 96px; padding-top: 64px; }
+.galeri figcaption { margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 32px; align-items: start; }
+.galeri h2 { font-size: 20px; line-height: 1.4; }
+.galeri figcaption p { max-width: 60ch; color: var(--muted); }
+.galeri .haplar { margin-top: 16px; }
+/* The Kalkan menu is a card, not a window: beside its label, at its own size. */
+.galeri .kart { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 32px 64px; align-items: center; }
+.galeri .kart figcaption { margin-top: 0; grid-template-columns: minmax(0, 1fr); }
+.genis { width: min(1120px, 100% - 32px); margin-inline: auto; }
+.genis .bolum { margin-top: 96px; padding-top: 0; }
+.genis .bolum > h2 { font-size: 28px; line-height: 1.3; }
+.ayrica dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; margin-top: 32px; }
+.ayrica dt { font-weight: 600; }
+.ayrica dd { margin-top: 4px; color: var(--muted); max-width: 52ch; }
+.kurulum .btn { margin-top: 24px; }
+.kurulum p { max-width: 68ch; }
+.metin { max-width: 760px; }
+code {
+  display: block; margin-top: 8px; padding: 8px 12px; border-radius: var(--r-sm); background: var(--chip);
+  font: 14px/1.5 "Cascadia Mono", Consolas, monospace; overflow-wrap: anywhere; user-select: all;
+}
+/* A command inside a sentence stays in the line: the same face and fill, no box of its own. */
+p code { display: inline; margin: 0; padding: 1px 4px; border-radius: var(--r-xs); font-size: .9em; }
+
+/* Questions: a row opens with its height moving, never in one frame (unit RL18). */
+.sss .liste { margin-top: 8px; max-width: 760px; }
+.sss details { border-top: 1px solid var(--card-border); }
+.sss details:first-child { border-top: 0; }   /* the heading's own line is above it */
+.sss details:last-child { border-bottom: 1px solid var(--card-border); }
+.sss summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 56px; padding: 12px 0; cursor: pointer; list-style: none; font-weight: 600; border-radius: var(--r-xs);
+}
+.sss summary::-webkit-details-marker { display: none; }
+.sss summary::after {
+  content: ""; flex: none; width: 8px; height: 8px; margin-right: 4px;
+  border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+  transition: transform var(--sure-boy) var(--egri);
+}
+.sss details[open] summary::after { transform: rotate(225deg); }
+.sss details::details-content {
+  block-size: 0; overflow: hidden;
+  transition: block-size var(--sure-boy) var(--egri), content-visibility var(--sure-boy) allow-discrete;
+}
+.sss details[open]::details-content { block-size: auto; }
+.sss details p { padding-bottom: 16px; max-width: 68ch; color: var(--muted); }
+.sss details code { margin: -8px 0 16px; color: var(--ink); }
+
+/* Footer: the logo once, small, and the plain links. */
+.alt { margin-top: 96px; border-top: 1px solid var(--card-border); padding: 32px 0 48px; font-size: 14px; color: var(--muted); }
+.alt-ic { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+.alt ul { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 0; list-style: none; }
+.alt a, .alt .tarih { display: inline-flex; align-items: center; min-height: var(--h-sm); color: var(--muted); font-weight: 400; }
+.alt a:hover { color: var(--ink); }
+.alt a[aria-current] { color: var(--ink); }
+.imza { display: inline-flex; align-items: center; gap: .375em; font-size: 12px; color: var(--ink); --logo-dodo: var(--brand); }
+.imza .simge { width: 1em; height: 1em; flex: none; }
+
+/* 404: the one sentence and the way home. */
+.yok { padding: 96px 0 32px; text-align: center; }
+.yok h1 { font-size: clamp(28px, 3.2vw, 36px); line-height: 1.2; }
+.yok .oz { margin-top: 16px; color: var(--muted); }
+.yok .eylem { margin-top: 32px; }
+.yok .not { margin-top: 24px; }
+
+@media (max-width: 720px) {
+  .sahne { padding-top: 48px; }
+  .sahne .oz { font-size: 16px; }
+  .sahne .eylem { margin-top: 32px; }
+  .sahne .ekran { margin-top: 48px; }
+  .sayfa, .giris { padding-top: 40px; }
+  .sayfa .oz, .giris .oz { font-size: 16px; }
+  .bolum { margin-top: 48px; }
+  .galeri { gap: 64px; padding-top: 40px; }
+  .galeri figcaption { grid-template-columns: minmax(0, 1fr); margin-top: 16px; }
+  .galeri .kart { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .genis .bolum { margin-top: 64px; }
+  .genis .bolum > h2 { font-size: 20px; }
+  .ayrica dl { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 24px; }
+  .alt { margin-top: 64px; }
+  .yok { padding-top: 64px; }
+}
+/* Reduced motion: no turning and no height change; the answer only fades in. */
+@media (prefers-reduced-motion: reduce) {
+  a, .btn, .hap { transition: none; }
+  .sss summary::after { transition: none; }
+  .sss details::details-content { block-size: auto; opacity: 0; transition: opacity .15s linear, content-visibility .15s allow-discrete; }
+  .sss details[open]::details-content { opacity: 1; }
+}
+/* High contrast: the system's colours; a button keeps an edge, a screen a frame. */
+@media (forced-colors: active) {
+  .btn, .hap { border: 1px solid ButtonText; }
+  .ekran img { outline: 1px solid CanvasText; }
+  .sss summary::after { border-color: CanvasText; }
+}

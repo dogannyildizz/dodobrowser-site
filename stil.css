@@ -80,10 +80,10 @@ main { flex: 1 0 auto; }
 
 /* Top bar: the horizontal logo, the details page, the language. The same on every page. */
 .ust { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; min-height: 64px; }
-/* The logo standard (marka\LOGO-STANDARDI.md): font-size is the capitals' height, the leaf is as tall (1em), the gap .375 of it. */
+/* The logo standard (marka\LOGO-STANDARDI.md): font-size is the capitals' height, the mark is as tall (1em; its width comes with the page's logo-yap block), the gap .375 of it. */
 .logo { display: inline-flex; align-items: center; gap: .375em; font-size: 16px; color: var(--ink); --logo-dodo: var(--brand); }
 .logo:hover { color: var(--ink); }
-.logo .simge { width: 1em; height: 1em; flex: none; }
+.logo .simge { height: 1em; flex: none; }
 .sag { display: flex; align-items: center; gap: 8px; font-size: 14px; }
 .sag a { display: inline-flex; align-items: center; min-height: var(--h-sm); padding: 0 8px; color: var(--muted); font-weight: 400; }
 .sag a:hover { color: var(--ink); }
@@ -204,7 +204,7 @@ p code { display: inline; margin: 0; padding: 1px 4px; border-radius: var(--r-xs
 .alt a:hover { color: var(--ink); }
 .alt a[aria-current] { color: var(--ink); }
 .imza { display: inline-flex; align-items: center; gap: .375em; font-size: 12px; color: var(--ink); --logo-dodo: var(--brand); }
-.imza .simge { width: 1em; height: 1em; flex: none; }
+.imza .simge { height: 1em; flex: none; }
 
 /* 404: the one sentence and the way home. */
 .yok { padding: 96px 0 32px; text-align: center; }

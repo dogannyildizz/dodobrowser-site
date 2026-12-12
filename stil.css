@@ -9,6 +9,16 @@
    Colours are start\dodo.css's roles under the same names and values (unit RL10 compares them),
    corners its scale (unit RL13), headings its voice (unit RL13b). No script, no font or file from
    another server. */
+/* The voice's typeface (Newsreader, SIL Open Font License 1.1, /yazi/Newsreader-OFL.txt; the program's own file,
+   start\yazi\). Over the network, so swap: the heading is there at once in the system's serif and takes Newsreader
+   as it arrives; the next pages have it from the cache. */
+@font-face {
+  font-family: "Newsreader";
+  src: url("/yazi/Newsreader.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   --bg: #F4F1EB;               /* dodo.css --bg-bottom: the leaf */
   --ink: #1C1A17;
@@ -31,8 +41,9 @@
   --sure-boy: 240ms;
   --sure-renk: 150ms;
   --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
-  /* The heading voice, as in the program (dodo.css --font-voice); off Windows a serif of the system. */
-  --font-voice: "Sitka Heading", "Sitka Subheading", "Sitka Text", Sitka, Georgia, serif;
+  /* The heading voice, as in the program (dodo.css --font-voice): Newsreader, from this site (/yazi/, the
+     @font-face below), so the same on every system. */
+  --font-voice: "Newsreader", "Sitka Heading", "Sitka Text", Georgia, serif;
   color-scheme: light;
   interpolate-size: allow-keywords;
 }

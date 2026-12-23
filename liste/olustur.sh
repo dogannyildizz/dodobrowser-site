@@ -49,7 +49,9 @@ publish engelli-alanlar.txt "HaGeZi's Multi LIGHT" "$version" \
   "alan adlari ayiklandi, tekrarlar ve istisnalarin alt alan adlari cikarildi." alanlar.tmp
 echo "Liste: $count alan adi (HaGeZi $version)"
 
-# The strict list: a failure here leaves yesterday's file and doesn't stop the main list.
+# The strict list: a failure here leaves yesterday's file and doesn't stop the main list. The job hears of it
+# (its last step ends it in red, liste.yml).
+strict_failed() { if [ -n "${GITHUB_ENV:-}" ]; then echo "LISTE_ALINMADI=1" >> "$GITHUB_ENV"; fi; }
 if curl -fsSL --max-time 120 "$pro_src" -o hagezi-pro.tmp; then
   pro_version=$(grep -m1 '^# Version:' hagezi-pro.tmp | sed 's/^# Version: *//' || true)
   cat istisna.tmp alanlar.tmp > pro-disi.tmp
@@ -59,6 +61,7 @@ if curl -fsSL --max-time 120 "$pro_src" -o hagezi-pro.tmp; then
   pro_count=$(wc -l < pro.tmp)
   if [ "$pro_count" -lt 1000 ] || [ "$pro_count" -gt 300000 ]; then
     echo "Siki liste beklenmedik boyutta ($pro_count satir), yayinlanmadi." >&2
+    strict_failed
   else
     publish engelli-alanlar-pro.txt "HaGeZi's Multi PRO" "$pro_version" \
       "alan adlari ayiklandi; engelli-alanlar.txt'nin (LIGHT) kapsadiklari, tekrarlar ve istisnalarin alt alan adlari cikarildi." pro.tmp
@@ -67,5 +70,6 @@ if curl -fsSL --max-time 120 "$pro_src" -o hagezi-pro.tmp; then
   rm -f hagezi-pro.tmp pro-disi.tmp pro.tmp
 else
   echo "Siki liste indirilemedi, dunku kaldi." >&2
+  strict_failed
 fi
 rm hagezi.tmp istisna.tmp alanlar.tmp

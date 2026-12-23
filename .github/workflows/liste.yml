@@ -26,9 +26,13 @@ jobs:
       - name: Listeyi olustur
         run: bash liste/olustur.sh
       # The filter lists (7 Oct 2026): a failure here leaves yesterday's file and
-      # doesn't stop the domain list.
+      # doesn't stop the domain list; the last step then ends the job in red (22 Dec 2026).
       - name: Filtre listesini olustur
-        run: bash liste/filtreler.sh || git checkout -- liste/filtreler.txt 2>/dev/null || true
+        run: |
+          if ! bash liste/filtreler.sh; then
+            echo "LISTE_ALINMADI=1" >> "$GITHUB_ENV"
+            git checkout -- liste/filtreler.txt 2>/dev/null || true
+          fi
       # Signed lists (review B-04, 29 Oct 2026): the program takes a list only with a valid signature.
       # The private key is the GitHub secret LISTE_IMZA_ANAHTARI, read only by this step.
       - name: Listeleri imzala
@@ -53,3 +57,10 @@ jobs:
           # The key as checkout itself sends it (a header, for this one command): never in the remote's address.
           git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" \
             push origin "HEAD:${GITHUB_REF_NAME}"
+      # A list not built today was passed over in silence: it could stay old for weeks and nobody knew. What was
+      # built is published above; the job still ends in red, and GitHub writes to its owner.
+      - name: Alinamayan liste varsa bildir
+        if: env.LISTE_ALINMADI == '1'
+        run: |
+          echo "::error::Bir liste bugun olusturulamadi, dunku hali yayinda kaldi (yukaridaki adimlara bak)."
+          exit 1

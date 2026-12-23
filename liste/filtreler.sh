@@ -24,6 +24,9 @@ declare -A src=(
   [easyprivacy]="https://easylist.to/easylist/easyprivacy.txt"
   [adguard-turkce]="https://filters.adtidy.org/extension/ublock/filters/13.txt"
 )
+# The least each source gives, about half of its usual size (24 Dec 2026): a maintenance page or a cut file in place of
+# one source passed under the others' total, and the list went out without it.
+declare -A least=([easylist]=40000 [easyprivacy]=28000 [adguard-turkce]=3000)
 versions=""
 # The program's fixes, by every name the lists use (keep in step with FilterEngine.FixNames).
 fixnames='set-constant|set|abort-on-property-read|aopr|abort-on-property-write|aopw|abort-current-script|acs|abort-current-inline-script|acis|abort-on-stack-trace|aost|addEventListener-defuser|aeld|no-setTimeout-if|nostif|setTimeout-defuser|no-setInterval-if|nosiif|setInterval-defuser|adjust-setTimeout|nano-stb|nano-setTimeout-booster|adjust-setInterval|nano-sib|nano-setInterval-booster|no-window-open-if|nowoif|window\.open-defuser|prevent-fetch|no-fetch-if|no-xhr-if|prevent-xhr|remove-attr|ra|remove-class|rc|set-attr|remove-node-text|rmnt|json-prune|set-local-storage-item|set-session-storage-item|set-cookie|remove-cookie|cookie-remover|m3u-prune'
@@ -55,9 +58,14 @@ for name in easylist easyprivacy adguard-turkce; do
     | grep -v -E '^[[:space:]]*(!|\[|$)' \
     | grep -v -E '##\+js|#@#\+js|#%#|#@%#|#\$#|#@\$#|#\?#|#@\?#|\$\$|\$\@\$' \
     | grep -v -E "$changers" \
-    >> "$name.filt"
-  tr -d '\r' < "$name.tmp" | grep -v -E '^[[:space:]]*(!|\[|$)' | keep_standins >> "$name.filt"
+    >> "$name.filt" || true
+  tr -d '\r' < "$name.tmp" | grep -v -E '^[[:space:]]*(!|\[|$)' | keep_standins >> "$name.filt" || true
   rm "$name.tmp"
+  got=$(wc -l < "$name.filt")
+  if [ "$got" -lt "${least[$name]}" ]; then
+    echo "$name beklenenden kisa ($got satir), filtre listesi yayinlanmadi." >&2
+    exit 1
+  fi
 done
 # Lines that break a site (filtre-istisnalari.txt, 10 Oct 2026): taken out as they are;
 # "+ rule" lines are our own rules added (data only: no script rule, its exception is fine).
